@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<title>P&amp;D DESIGN · 피엔디 디자인</title>
+<meta name="description" content="피엔디 디자인(P&D DESIGN) — 경남 양산 · 부산 · 김해 · 울산 상업공간·프랜차이즈 인테리어 설계·시공. 3D 시안과 완공이 1:1로 맞는 시공.">
+<meta name="keywords" content="인테리어, 프랜차이즈 인테리어, 상업공간 인테리어, 카페 인테리어, 양산 인테리어, 부산 인테리어, 김해 인테리어, 울산 인테리어, 피엔디 디자인, P&D DESIGN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="P&amp;D DESIGN · 피엔디 디자인">
+<meta property="og:description" content="경남 양산 · 부산 · 김해 · 울산 상업공간·프랜차이즈 인테리어 설계·시공. 14개 카테고리 실물 시공 포트폴리오.">
+<meta property="og:url" content="https://pd-design-jpg.github.io/">
+<meta property="og:site_name" content="P&amp;D DESIGN">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://pd-design-jpg.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232F2A26'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%23A6835D' text-anchor='middle'%3EP%26D%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Noto+Serif+KR:wght@300;400&display=swap">
+<style>
+  :root{
+    --char:#2F2A26;
+    --taupe:#433D38;
+    --beige:#EFE9DF;
+    --cream:#FAF7F2;
+    --stone:#DDD5C9;
+    --gold:#A6835D;
+    --goldink:#876744;
+    --muted:#7D746B;
+    --ink:#1C1917;
+    --line:rgba(47,42,38,.13);
+    --line-soft:rgba(47,42,38,.07);
+    --serif:'Bodoni Moda',Georgia,'Times New Roman',serif;
+    --serif-kr:'Bodoni Moda','Hahmlet','Noto Serif KR',Georgia,serif;
+    --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --pad:clamp(20px,4.8vw,72px);
+    --maxw:1280px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--char);
+    font-family:var(--sans);
+    font-weight:400;line-height:1.68;letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+    padding-bottom:32px;padding-bottom:calc(32px + env(safe-area-inset-bottom));
+  }
+  body.lock{overflow:hidden}
+  main{background:var(--cream);display:block}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  h1,h2,h3,h4,p,figure{margin:0}
+  ::selection{background:var(--gold);color:#fff}
+  .serif{font-family:var(--serif);font-weight:400;letter-spacing:.01em}
+  .container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+  .eyebrow{font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--goldink);font-weight:600}
+  .rule{height:1px;background:var(--line);border:0;margin:0}
+
+  /* ── top bar ───────────────────────────────────────────── */
+  .topbar{
+    position:fixed;top:0;left:0;right:0;z-index:70;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:18px var(--pad) 16px;
+    padding:calc(18px + env(safe-area-inset-top)) var(--pad) 16px;
+    color:var(--cream);
+    transition:background .5s var(--ease),color .5s var(--ease),padding .4s var(--ease),box-shadow .5s var(--ease);
+  }
+  .topbar.scrolled{
+    background:rgba(250,247,242,.9);
+    -webkit-backdrop-filter:saturate(1.5) blur(18px);backdrop-filter:saturate(1.5) blur(18px);
+    color:var(--char);padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:11px;
+    box-shadow:0 1px 0 var(--line-soft)
+  }
+  .brand{
+    display:flex;align-items:baseline;gap:9px;
+    font-family:var(--serif);font-size:15px;letter-spacing:.3em;line-height:1;text-transform:uppercase
+  }
+  .brand small{font-family:var(--sans);font-size:8px;letter-spacing:.4em;opacity:.62;font-weight:500}
+  .nav{display:flex;align-items:center;gap:clamp(16px,2.6vw,30px);font-size:10px;letter-spacing:.24em;text-transform:uppercase}
+  .nav a{position:relative;padding:6px 0;opacity:.86;white-space:nowrap}
+  .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:currentColor;transition:right .45s var(--ease)}
+  .nav a:hover::after,.nav a:focus-visible::after{right:0}
+  .nav a.call span{font-family:var(--sans);letter-spacing:.06em;text-transform:none;font-size:11px}
+  .progress{position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);z-index:2}
+  @media(max-width:400px){
+    .brand{font-size:13px;letter-spacing:.24em}
+    .nav{font-size:9px;letter-spacing:.16em;gap:14px}
+  }
+
+  /* ── hero ──────────────────────────────────────────────── */
+  .hero{
+    position:relative;height:100vh;height:100svh;min-height:560px;background:#141210;color:var(--cream);
+    overflow:hidden;isolation:isolate;display:grid;grid-template-rows:1fr auto
+  }
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.15s var(--ease);pointer-events:none}
+  .hero-slide.is-on{opacity:1}
+  .hero-slide img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.07);transition:transform 9s linear}
+  .hero-slide.is-on img{transform:scale(1)}
+  .hero-veil{
+    position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:
+      linear-gradient(180deg,rgba(10,9,8,.66) 0%,rgba(10,9,8,.34) 15%,rgba(10,9,8,.16) 34%,rgba(10,9,8,.24) 56%,rgba(10,9,8,.56) 78%,rgba(10,9,8,.86) 100%),
+      radial-gradient(ellipse 88% 64% at 50% 50%,rgba(10,9,8,.4) 0%,rgba(10,9,8,.1) 64%,rgba(10,9,8,0) 100%);
+  }
+  .hero-stage{
+    position:relative;z-index:3;
+    display:grid;grid-template-rows:1fr auto auto;grid-template-columns:minmax(0,1fr);justify-items:stretch;
+    padding:96px var(--pad) 0;
+    padding:calc(96px + env(safe-area-inset-top)) var(--pad) 0;
+  }
+  .hero-lockup{grid-row:1;align-self:center;justify-self:center;text-align:center;width:100%}
+  .hero-kicker{
+    font-size:9px;letter-spacing:.42em;text-transform:uppercase;
+    color:rgba(250,247,242,.68);margin-bottom:clamp(16px,2.6vh,30px)
+  }
+  .hero-kicker span{color:rgba(250,247,242,.5)}
+  .hero-kicker span::before{content:"·";color:var(--gold);margin:0 .7em}
+  .hero-wordmark{
+    --w:min(clamp(88px,33vw,344px),32vh);
+    --w:min(clamp(88px,33vw,344px),32svh);
+    font-family:var(--serif);font-weight:400;line-height:.84;letter-spacing:0;
+    color:rgba(250,247,242,.93);text-shadow:0 4px 46px rgba(0,0,0,.38)
+  }
+  .wm-a{display:block;font-size:var(--w);letter-spacing:.004em}
+  .wm-b{
+    display:block;font-size:calc(var(--w)*.33);letter-spacing:.44em;text-indent:.44em;
+    margin-top:calc(var(--w)*.07);text-transform:uppercase;color:rgba(250,247,242,.86)
+  }
+  .hero-line{
+    margin-top:clamp(20px,3.4vh,38px);font-size:clamp(11px,1.25vw,13px);
+    letter-spacing:.16em;color:rgba(250,247,242,.7);word-break:keep-all;text-shadow:0 1px 12px rgba(0,0,0,.4)
+  }
+  .hero-line::before{
+    content:"";display:block;width:1px;height:clamp(22px,3.4vh,38px);margin:0 auto clamp(12px,1.8vh,20px);
+    background:linear-gradient(to bottom,rgba(250,247,242,.5),rgba(250,247,242,0))
+  }
+  .hero-scroll{
+    position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);z-index:4;
+    display:flex;flex-direction:column;align-items:flex-start;gap:12px;
+    font-size:8.5px;letter-spacing:.4em;text-transform:uppercase;color:rgba(250,247,242,.68);
+    text-shadow:0 1px 10px rgba(0,0,0,.5)
+  }
+  .hero-scroll::after{
+    content:"";width:1px;height:54px;
+    background:linear-gradient(to bottom,rgba(250,247,242,.55),rgba(250,247,242,0));
+    animation:drip 2.6s var(--ease) infinite
+  }
+  @keyframes drip{0%{transform:scaleY(.2);transform-origin:top;opacity:.2}45%{transform:scaleY(1);transform-origin:top;opacity:1}100%{transform:scaleY(1);transform-origin:top;opacity:0}}
+  .hero-rail{
+    position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);z-index:4;
+    display:flex;align-items:center;gap:clamp(9px,1.3vw,15px);
+    font-family:var(--serif);font-size:11px;letter-spacing:.16em;color:rgba(250,247,242,.7);
+    text-shadow:0 1px 12px rgba(0,0,0,.6)
+  }
+  .hero-rail button{position:relative;padding:5px 1px;transition:color .35s var(--ease)}
+  .hero-rail button:hover{color:rgba(250,247,242,.85)}
+  .hero-rail button.is-on{color:#FAF7F2}
+  .hero-rail button.is-on::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor}
+  .hero-rail i{font-style:normal;opacity:.45;font-size:9px}
+  .hero-foot{
+    grid-row:3;position:relative;z-index:4;
+    padding:0 0 clamp(22px,3.6vh,40px);
+    display:flex;align-items:flex-end;justify-content:space-between;gap:18px
+  }
+  .hero-cap{max-width:min(600px,80%)}
+  .cap-kicker{font-size:8.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(250,247,242,.6)}
+  .cap-name{
+    font-family:var(--serif-kr);font-weight:400;line-height:1.25;
+    font-size:clamp(17px,2.3vw,27px);margin-top:9px;color:#FAF7F2;word-break:keep-all
+  }
+  .cap-meta{margin-top:7px;font-size:11.5px;letter-spacing:.03em;color:rgba(250,247,242,.66);word-break:keep-all}
+  .hero-cap > *{transition:opacity .4s var(--ease),transform .5s var(--ease)}
+  .hero-cap.swap > *{opacity:0;transform:translateY(6px)}
+  .hero-bar{
+    position:relative;z-index:5;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    min-height:46px;
+    padding:13px var(--pad);
+    padding:13px var(--pad) calc(13px + env(safe-area-inset-bottom));
+    background:var(--ink);color:rgba(250,247,242,.58);
+    font-size:8.5px;letter-spacing:.26em;text-transform:uppercase
+  }
+  .hero-bar a{color:inherit;transition:color .3s}
+  .hero-bar a:hover{color:#FAF7F2}
+  .hb-left{white-space:nowrap}
+  .hb-mid{position:relative;color:#FAF7F2;padding:3px 0;white-space:nowrap;flex:0 0 auto}
+  .hb-mid::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;opacity:.55;transition:opacity .3s}
+  .hb-mid:hover::after{opacity:1}
+  .hb-right{display:flex;align-items:center;gap:12px;white-space:nowrap}
+  .hb-right i{width:1px;height:9px;background:rgba(250,247,242,.26)}
+  .hb-right b{font-weight:400;color:rgba(250,247,242,.92);letter-spacing:.2em}
+  @media (max-height:620px){
+    .hero-stage{padding-top:76px;padding-top:calc(76px + env(safe-area-inset-top))}
+    .hero-line{display:none}
+  }
+  @media(max-width:900px){
+    .hb-left{display:none}
+  }
+  @media(max-width:720px){
+    .hero-stage{padding:84px var(--pad) 0;padding:calc(84px + env(safe-area-inset-top)) var(--pad) 0}
+    .hero-scroll{display:none}
+    .hero-rail{position:static;transform:none;justify-self:end;margin-bottom:14px}
+    .hero-foot{flex-direction:column;align-items:stretch;gap:14px;padding-bottom:20px}
+    .hero-cap{max-width:100%}
+    .cap-name{font-size:17px;margin-top:7px}
+    .cap-meta{font-size:10.5px;margin-top:5px;line-height:1.6}
+    .hero-bar{font-size:8px;letter-spacing:.16em;min-height:42px;padding:12px var(--pad);padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom))}
+    .hb-region{letter-spacing:.16em}
+    .hb-right{gap:8px}
+  }
+  @media(max-width:560px){
+    .hero-kicker{font-size:8px;letter-spacing:.32em}
+    .hero-kicker span{display:none}
+  }
+  @media(max-width:400px){
+    .cap-meta{display:none}
+  }
+  @media(max-width:360px){
+    .hb-right b,.hb-right i{display:none}
+  }
+  .section{scroll-margin-top:64px}
+
+  /* ── marquee ───────────────────────────────────────────── */
+  .marquee{overflow:hidden;border-bottom:1px solid var(--line-soft);background:var(--cream);padding:15px 0}
+  .marquee-track{display:flex;width:max-content;animation:slide 52s linear infinite}
+  .marquee span{
+    font-family:var(--serif);font-size:10px;letter-spacing:.42em;text-transform:uppercase;
+    color:var(--muted);padding:0 26px;white-space:nowrap
+  }
+  .marquee em{font-style:normal;color:var(--stone)}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  /* ── sections ──────────────────────────────────────────── */
+  .section{padding:clamp(62px,8.6vw,124px) 0}
+  .section.alt{background:var(--beige)}
+  .sec-head{display:grid;gap:18px;margin-bottom:clamp(28px,4.4vw,56px);border-top:1px solid var(--line);padding-top:clamp(20px,2.6vw,34px)}
+  .section.alt .sec-head{border-top-color:rgba(47,42,38,.16)}
+  .sec-head h2{font-family:var(--serif-kr);font-size:clamp(28px,4.3vw,52px);line-height:1.12;font-weight:400;letter-spacing:-.005em;margin-top:12px;word-break:keep-all}
+  .sec-head .lead{color:var(--muted);font-size:14px;max-width:50ch;line-height:1.85;word-break:keep-all}
+  @media(min-width:900px){
+    .sec-head{grid-template-columns:minmax(0,1fr) minmax(0,.7fr);align-items:end;column-gap:56px}
+    .sec-head .lead{padding-bottom:6px;justify-self:end}
+  }
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ── strengths ─────────────────────────────────────────── */
+  .strength-grid{display:grid;border-top:1px solid var(--line)}
+  .strength{padding:24px 0 26px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:16px 18px;align-items:start}
+  .strength .idx{font-size:9px;letter-spacing:.24em;color:var(--goldink);padding-top:8px}
+  .strength .num{font-family:var(--serif);font-size:clamp(38px,6.6vw,58px);line-height:.9;letter-spacing:-.02em;grid-column:1;grid-row:2}
+  .strength .num sup{font-size:.24em;letter-spacing:.06em;vertical-align:super;color:var(--goldink);margin-left:.06em}
+  .strength h3{grid-column:2;grid-row:2;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.45}
+  .strength p{grid-column:2;grid-row:3;color:var(--muted);font-size:12.5px;line-height:1.75;margin-top:-8px}
+  @media(min-width:720px){
+    .strength-grid{grid-template-columns:repeat(2,1fr)}
+    .strength{padding:30px 26px 34px;border-left:1px solid var(--line)}
+    .strength:nth-child(odd){border-left:0;padding-left:0}
+  }
+  @media(min-width:1120px){
+    .strength-grid{grid-template-columns:repeat(4,1fr)}
+    .strength{padding:34px 26px 30px}
+    .strength:nth-child(odd){border-left:1px solid var(--line);padding-left:26px}
+    .strength:first-child{border-left:0;padding-left:0}
+  }
+
+  /* ── works ─────────────────────────────────────────────── */
+  .grid{display:grid;gap:clamp(16px,2.1vw,30px);grid-template-columns:1fr;grid-auto-flow:dense}
+  @media(min-width:660px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1040px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .card{position:relative;cursor:pointer;animation:cardIn .5s var(--ease) both}
+  .card.is-hidden{display:none}
+  @keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+  .card-media{position:relative;overflow:hidden;background:#ddd7c9;aspect-ratio:3/4}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .6s}
+  .card:hover .card-media img,.card:focus-visible .card-media img{transform:scale(1.05)}
+  .card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,12,11,.45),transparent 55%);opacity:0;transition:opacity .5s}
+  .card:hover .card-media::after,.card:focus-visible .card-media::after{opacity:1}
+  .card-cat{
+    position:absolute;top:0;left:0;font-size:8.5px;letter-spacing:.26em;text-transform:uppercase;
+    color:#fff;background:rgba(20,18,16,.34);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:7px 11px
+  }
+  .card-view{
+    position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;
+    font-size:9px;letter-spacing:.28em;color:#fff;opacity:0;transform:translateY(6px);transition:.45s var(--ease)
+  }
+  .card:hover .card-view,.card:focus-visible .card-view{opacity:1;transform:none}
+  .card-view i{display:block;width:22px;height:1px;background:#fff}
+  .card-body{padding:15px 0 6px;border-top:1px solid transparent}
+  .card-body h3{font-family:var(--serif-kr);font-size:16.5px;font-weight:400;letter-spacing:-.005em;line-height:1.4;word-break:keep-all}
+  .card-body .sub{font-size:12px;color:var(--muted);margin-top:5px;word-break:keep-all}
+  .card-body .meta{font-size:10.5px;letter-spacing:.02em;color:var(--goldink);margin-top:9px;word-break:keep-all}
+  .card:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+  @media(min-width:660px){
+    .card.span2{grid-column:span 2;display:flex;flex-direction:column}
+    .card.span2 .card-media{aspect-ratio:16/9}
+    .card.span2 .card-body{margin-top:auto}
+  }
+  @media(min-width:1040px){
+    .card.span2 .card-media{aspect-ratio:auto;flex:1 1 auto;min-height:0}
+  }
+
+  /* ── process ───────────────────────────────────────────── */
+  .process{display:grid;gap:0;border-top:1px solid var(--line)}
+  .step{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .step b{font-family:var(--serif);font-size:12px;color:var(--goldink);letter-spacing:.14em;font-weight:400}
+  .step h4{font-size:14px;font-weight:600;letter-spacing:-.01em}
+  .step p{grid-column:2;font-size:12px;color:var(--muted);margin-top:-6px;line-height:1.7}
+  @media(min-width:800px){.process{grid-template-columns:repeat(4,1fr)}
+    .step{border-bottom:0;padding:0 26px;grid-template-columns:1fr;gap:6px}
+    .step:first-child{padding-left:0}
+    .step p{grid-column:1}
+  }
+
+  /* ── before/after compare slider ───────────────────────── */
+  .ba-wrap{position:relative;border-radius:2px;overflow:hidden;background:var(--stone);aspect-ratio:16/10;max-height:600px;user-select:none;-webkit-user-select:none;touch-action:pan-y;border:1px solid var(--line)}
+  @media(max-width:600px){.ba-wrap{aspect-ratio:4/3}}
+  .ba-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .ba-before{position:absolute;inset:0;overflow:hidden;width:50%}
+  .ba-before img{position:absolute;top:0;left:0;width:100%;height:100%;max-width:none;object-fit:cover;pointer-events:none}
+  .ba-tag{position:absolute;top:14px;z-index:4;padding:7px 13px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;background:rgba(28,25,23,.66);color:#FAF7F2;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .ba-tag.left{left:14px}
+  .ba-tag.right{right:14px;background:rgba(166,131,93,.92)}
+  .ba-handle{position:absolute;top:0;bottom:0;left:50%;width:1px;background:#FAF7F2;z-index:5;transform:translateX(-50%);cursor:ew-resize;box-shadow:0 0 14px rgba(0,0,0,.25)}
+  .ba-knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--char);border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 6px 24px rgba(47,42,38,.24);font-size:12px;font-weight:700}
+  .ba-note{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;font-size:11.5px;letter-spacing:.02em;color:var(--muted)}
+
+  /* ── signature finishes ────────────────────────────────── */
+  .sig{background:var(--cream)}
+  .sig-grid{display:grid;gap:clamp(14px,2.2vw,24px);grid-template-columns:1fr}
+  @media(min-width:820px){.sig-grid{grid-template-columns:repeat(3,1fr)}}
+  .sig-item{position:relative;display:flex;flex-direction:column;gap:8px;padding:clamp(24px,3vw,34px) clamp(20px,2.6vw,32px) clamp(22px,2.6vw,30px);background:#fff;border:1px solid var(--line);border-radius:2px}
+  .sig-item::before{content:"";position:absolute;left:0;top:0;width:40px;height:2px;background:var(--gold)}
+  .sig-no{font-family:var(--serif);font-size:11px;letter-spacing:.3em;color:var(--goldink)}
+  .sig-item h3{font-family:var(--serif-kr);font-size:clamp(17px,2vw,20px);font-weight:400;letter-spacing:-.005em;line-height:1.4;word-break:keep-all;margin-top:2px}
+  .sig-sub{font-family:var(--serif);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .sig-body{font-size:12.5px;line-height:1.85;color:var(--taupe);word-break:keep-all;margin-top:8px}
+  .sig-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:16px}
+  .sig-tags span{font-size:10px;letter-spacing:.06em;padding:5px 10px;border-radius:999px;background:var(--beige);color:var(--goldink);border:1px solid var(--line-soft)}
+  .sig-note{margin-top:clamp(18px,2.6vw,26px);font-size:11px;color:var(--muted);line-height:1.75;word-break:keep-all}
+
+  /* ── quick estimator ───────────────────────────────────── */
+  .est-box{display:grid;gap:30px;background:#fff;border:1px solid var(--line);padding:clamp(22px,4vw,44px);border-radius:2px}
+  @media(min-width:880px){.est-box{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}}
+  .est-group{margin-bottom:24px}
+  .est-group:last-child{margin-bottom:0}
+  .est-label{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:600;margin-bottom:11px;color:var(--char);letter-spacing:.02em}
+  .est-label span{color:var(--goldink);font-family:var(--serif);font-size:18px;letter-spacing:.02em}
+  .est-pills{display:flex;flex-wrap:wrap;gap:8px}
+  .est-pill{padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:500;transition:.25s var(--ease)}
+  .est-pill:hover{color:var(--char);border-color:rgba(47,42,38,.28)}
+  .est-pill.active{background:var(--char);color:var(--cream);border-color:var(--char)}
+  .est-range{width:100%;accent-color:var(--gold);height:6px;cursor:pointer}
+  .est-result{background:var(--beige);padding:clamp(22px,3.4vw,34px);border-radius:2px;border:1px solid var(--line)}
+  .est-result .eyebrow{margin-bottom:10px}
+  .est-price{font-family:var(--serif-kr);font-size:clamp(26px,3.8vw,36px);font-weight:400;color:var(--char);line-height:1.25}
+  .est-meta{margin-top:12px;font-size:12.5px;color:var(--muted);line-height:1.75}
+  .est-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .est-cta a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-size:12.5px;font-weight:600;transition:.25s}
+  .est-cta .primary{background:var(--char);color:var(--cream)}
+  .est-cta .primary:hover{background:var(--gold)}
+  .est-cta .ghost{border:1px solid rgba(47,42,38,.2);color:var(--char);background:transparent}
+  .est-cta .ghost:hover{border-color:var(--char)}
+  .est-disc{margin-top:14px;font-size:10.5px;color:var(--muted);line-height:1.6}
+
+  /* ── contact ───────────────────────────────────────────── */
+  .contact{background:var(--taupe);color:var(--cream);padding-top:clamp(68px,9vw,128px)}
+  .contact .eyebrow{color:var(--gold)}
+  .contact h2{
+    font-family:var(--serif);font-weight:400;font-size:clamp(36px,6.4vw,80px);
+    line-height:1.02;letter-spacing:-.005em;margin-top:18px
+  }
+  .contact .kor{font-size:clamp(13.5px,1.9vw,17px);color:rgba(246,242,234,.76);margin-top:20px;font-weight:400;max-width:42ch;word-break:keep-all;line-height:1.75}
+  .contact .actions{display:flex;flex-wrap:wrap;gap:12px;margin:clamp(28px,4vw,42px) 0 0}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:15px 26px;border-radius:999px;font-size:13px;letter-spacing:.03em;font-weight:600;
+    transition:.35s var(--ease);border:1px solid transparent
+  }
+  .btn svg{width:15px;height:15px}
+  .btn.fill{background:var(--cream);color:var(--char)}
+  .btn.fill:hover{background:var(--gold);color:#fff}
+  .btn.line{border-color:rgba(246,242,234,.3);color:var(--cream)}
+  .btn.line:hover{border-color:var(--cream);background:rgba(246,242,234,.08)}
+  .info{display:grid;gap:0;margin:clamp(36px,5vw,64px) 0 0;border-top:1px solid rgba(246,242,234,.14)}
+  .info-row{display:grid;grid-template-columns:88px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid rgba(246,242,234,.14);font-size:13px}
+  .info-row dt{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:rgba(246,242,234,.42);padding-top:4px}
+  .info-row dd{margin:0;color:rgba(246,242,234,.88)}
+  .info-row dd a{border-bottom:1px solid rgba(246,242,234,.22);padding-bottom:1px}
+  .info-row dd a:hover{border-color:var(--gold)}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding:28px 0 calc(10px + env(safe-area-inset-bottom));font-size:9.5px;letter-spacing:.18em;color:rgba(246,242,234,.36);text-transform:uppercase}
+
+  /* ── lightbox ──────────────────────────────────────────── */
+  .lb{
+    position:fixed;inset:0;z-index:120;background:rgba(14,12,11,.97);
+    display:grid;grid-template-rows:auto 1fr auto;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s;
+    color:var(--cream);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)
+  }
+  .lb.open{opacity:1;visibility:visible}
+  .lb-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:calc(14px + env(safe-area-inset-top)) clamp(16px,4vw,34px) 8px}
+  .lb-title{font-family:var(--serif-kr);font-size:14px;font-weight:400;letter-spacing:-.005em}
+  .lb-title span{display:block;font-family:var(--sans);font-size:8.5px;letter-spacing:.26em;text-transform:uppercase;color:rgba(246,242,234,.45);margin-top:4px;font-weight:400}
+  .lb-close{width:42px;height:42px;border-radius:50%;border:1px solid rgba(246,242,234,.3);display:grid;place-items:center;flex:0 0 auto;transition:.3s}
+  .lb-close:hover{background:var(--cream);color:var(--char);border-color:var(--cream)}
+  .lb-close svg{width:15px;height:15px}
+  .lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding:0 clamp(8px,3vw,44px);touch-action:pan-y}
+  .lb-stage img{
+    max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
+    pointer-events:none;-webkit-user-drag:none;
+    opacity:0;transform:scale(.995);transition:opacity .35s var(--ease),transform .5s var(--ease)
+  }
+  .lb-stage img.ready{opacity:1;transform:none}
+  .lb-arrow{
+    position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;
+    background:rgba(246,242,234,.1);border:1px solid rgba(246,242,234,.24);display:grid;place-items:center;transition:.3s
+  }
+  .lb-arrow:hover{background:var(--cream);color:var(--char)}
+  .lb-arrow svg{width:16px;height:16px}
+  .lb-arrow.prev{left:clamp(6px,2vw,26px)}
+  .lb-arrow.next{right:clamp(6px,2vw,26px)}
+  .lb-foot{padding:10px clamp(16px,4vw,34px) calc(16px + env(safe-area-inset-bottom));display:grid;gap:12px}
+  .lb-info{display:flex;align-items:baseline;justify-content:space-between;gap:16px;font-size:11.5px;color:rgba(246,242,234,.64)}
+  .lb-count{font-family:var(--serif);font-size:12px;letter-spacing:.16em;color:rgba(246,242,234,.8);flex:0 0 auto}
+  .lb-thumbs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .lb-thumbs::-webkit-scrollbar{display:none}
+  .lb-thumbs button{
+    flex:0 0 auto;width:54px;height:54px;background-size:cover;background-position:center;
+    opacity:.42;transition:.3s;border:1px solid transparent;border-radius:1px
+  }
+  .lb-thumbs button[aria-current="true"]{opacity:1;border-color:var(--gold)}
+  @media(min-width:820px){
+    .lb-thumbs button{width:66px;height:66px}
+    .lb-stage img{max-height:calc(100svh - 230px)}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+    .reveal{opacity:1;transform:none}
+    .hero-slide img{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="P&amp;D DESIGN 홈">P&amp;D<small>Design</small></a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="#works">Projects</a>
+    <a href="#estimate">10초 견적</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="top">
+
+  <!-- ① HERO -->
+  <section class="hero" id="hero" aria-label="대표작 슬라이더">
+    <div class="hero-media">
+      <figure class="hero-slide is-on"
+        data-kicker="Bar &amp; Lounge · Nightlife"
+        data-name="바 &amp; 라운지"
+        data-short="바 &amp; 라운지"
+        data-meta="아치 진열장 · 타공 스틸 · 앰버·블루 간접등">
+        <img src="img/bar-01.jpg" alt="아치 진열장과 타공 스틸 바 — 앰버·블루 조명의 바 라운지" fetchpriority="high">
+      </figure>
+      <figure class="hero-slide"
+        data-kicker="Bakery &amp; Cafe · Flagship"
+        data-name="500 Bakery &amp; Cafe"
+        data-short="500 Bakery &amp; Cafe"
+        data-meta="2층 규모 · 웨인스코팅 라운지 · 노출콘크리트">
+        <img src="img/bakery-04.jpg" alt="500 Bakery &amp; Cafe 웨인스코팅 라운지와 라운지 소파" loading="lazy">
+      </figure>
+      <figure class="hero-slide"
+        data-kicker="Dining · Omakase"
+        data-name="오마카세 · 우드 다이닝"
+        data-short="오마카세"
+        data-meta="원목 천장 · 라탄 펜던트 · 간접조명 선반">
+        <img src="img/dining-02.jpg" alt="오마카세 원목 천장과 라탄 펜던트, 간접조명 선반" loading="lazy">
+      </figure>
+      <figure class="hero-slide"
+        data-kicker="Entertainment · The Rock"
+        data-name="더락 본점 리모델링"
+        data-short="더락 본점"
+        data-meta="스터코 거벽 · 그린·퍼플 네온 복도">
+        <img src="img/rock-05.jpg" alt="그린·퍼플 조명이 이어지는 더락 본점 글라스 복도" loading="lazy">
+      </figure>
+      <figure class="hero-slide"
+        data-kicker="Art Wall · Special Finish"
+        data-name="레이저 타공 아트월"
+        data-short="아트월"
+        data-meta="레이저 타공 · 블루 간접조명 · 특수 미장">
+        <img src="img/art-02.jpg" alt="레이저 타공 파티션과 블루 간접조명의 바" loading="lazy">
+      </figure>
+    </div>
+    <div class="hero-veil" aria-hidden="true"></div>
+
+    <div class="hero-stage">
+      <div class="hero-lockup">
+        <p class="hero-kicker">Interior Design &amp; Construction <span>Yangsan · Busan</span></p>
+        <h1 class="hero-wordmark"><span class="wm-a">P&amp;D</span><span class="wm-b">DESIGN</span></h1>
+        <p class="hero-line">도면과 시안 그대로, 브랜드의 공간을 짓습니다</p>
+      </div>
+
+      <p class="hero-scroll" aria-hidden="true">Scroll</p>
+      <div class="hero-rail" id="heroRail" role="group" aria-label="대표 프로젝트 선택"></div>
+
+      <div class="hero-foot">
+        <div class="hero-cap" id="heroCap" aria-live="polite">
+          <p class="cap-kicker" id="capKicker">Bar &amp; Lounge · Nightlife</p>
+          <p class="cap-name" id="capName">바 &amp; 라운지</p>
+          <p class="cap-meta" id="capMeta">아치 진열장 · 타공 스틸 · 앰버·블루 간접등</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bar">
+      <a class="hb-left" href="#about">Commercial · Franchise Interiors</a>
+      <a class="hb-mid" href="#works">View all projects</a>
+      <div class="hb-right">
+        <span class="hb-region">Yangsan · Busan · Gyeongnam</span>
+        <i aria-hidden="true"></i>
+        <b id="hbName">바 &amp; 라운지</b>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee">
+      <span>Beyond the Space</span><span><em>·</em></span><span>공간 그 이상의 가치</span><span><em>·</em></span>
+      <span>Interior Design &amp; Construction</span><span><em>·</em></span><span>상업 · 프랜차이즈 · 주거</span><span><em>·</em></span>
+    </div>
+  </div>
+
+  <!-- ② BRAND & STRENGTH -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">01 — Brand &amp; Strength</p>
+          <h2>브랜드 &amp;<br>핵심 경쟁력</h2>
+        </div>
+        <p class="lead">공간은 브랜드의 첫인상입니다. 축적된 현장 시공 노하우와 디자인 감각으로, 도면과 시안 그대로의 공간을 완성합니다. 3D 입체 검토를 더해 완공 오차를 줄이고, 설계부터 A/S까지 한 팀이 책임집니다.</p>
+      </div>
+
+      <div class="strength-grid">
+        <div class="strength reveal">
+          <span class="idx">01</span>
+          <div class="num">DIRECT</div>
+          <h3>설계 · 시공 직영</h3>
+          <p>실측부터 설계, 현장 시공, 마감까지 직영 팀이 예측 가능한 일정과 품질로 완성합니다.</p>
+        </div>
+        <div class="strength reveal">
+          <span class="idx">02</span>
+          <div class="num">3D</div>
+          <h3>시안 그대로의 완성도</h3>
+          <p>고퀄리티 3D 시안과 AI 설계 검토로 시안과 실제 결과물을 일치시킵니다.</p>
+        </div>
+        <div class="strength reveal">
+          <span class="idx">03</span>
+          <div class="num">FM</div>
+          <h3>기초 공정 · 책임 시공</h3>
+          <p>고마스 방수 · 레이저 레벨링 등 보이지 않는 기초부터 철저히 시공하고 직접 A/S합니다.</p>
+        </div>
+        <div class="strength reveal">
+          <span class="idx">04</span>
+          <div class="num">N<sup>STORE</sup></div>
+          <h3>프랜차이즈 다점포 시공</h3>
+          <p>다점포 프랜차이즈 매뉴얼 시공 경험으로 지점마다 동일한 품질을 유지합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ②-B BEFORE / AFTER SLIDER -->
+  <section class="section alt" id="compare">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">01.5 — 3D to Reality · 1:1</p>
+          <h2>시안 그대로,<br>1:1 완공</h2>
+        </div>
+        <p class="lead">가운데 선을 좌우로 밀어 보세요. 스케치업으로 먼저 세운 3D 시안과 실제 완공 사진을 같은 구도로 겹쳤습니다. 아치형 프레임부터 조명 트러스·스팟 배치, 바 카운터와 스툴 라인까지 — 시안과 실물이 1:1로 맞아떨어집니다.</p>
+      </div>
+
+      <div class="ba-wrap reveal" id="baWrap" role="slider" aria-label="3D 시안과 실제 완공 비교 슬라이더" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+        <img class="ba-img" src="img/bar-08.jpg" alt="실제 완공 — 아치형 백바 선반과 바 카운터, 블루 스툴 라인이 그대로 선 완공 현장">
+        <div class="ba-before" id="baBefore">
+          <img src="img/compare-before.jpg" alt="스케치업 3D 시안 — 같은 자리의 아치형 선반과 바 카운터, 스툴 배치" id="baBeforeImg">
+        </div>
+        <span class="ba-tag left">Before · 스케치업 3D 시안</span>
+        <span class="ba-tag right">After · 실제 완공</span>
+        <div class="ba-handle" id="baHandle">
+          <div class="ba-knob" aria-hidden="true">↔</div>
+        </div>
+      </div>
+      <div class="ba-note reveal">
+        <span>← 좌우로 드래그 — 3D 시안 ↔ 실제 완공</span>
+        <span>도면 · 3D 원본은 미팅 및 계약 후 제공</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ PORTFOLIO -->
+  <section class="section" id="works">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">02 — Selected Works</p>
+          <h2>포트폴리오</h2>
+        </div>
+        <p class="lead">500 Bakery &amp; Cafe 대형 플래그십, 바·라운지, 왓더버거 공정별 시공, 해운대 민우헤어, 더락 본점 리모델링, 제주타운하우스, 오마카세, 금방·주얼리샵, 울산 발레학원, 펫샵, 오피스·사옥 리모델링, 컨테이너 하우스까지 — 업종별 대표 현장입니다. 스케치업 3D 설계 초안과 실제 완공 사진, 기초 공정(방수·타일), 수작업 아트월·특수 마감까지 함께 담았습니다. 카드를 누르면 사진을 크게 넘겨볼 수 있습니다.</p>
+      </div>
+
+      <div class="grid" id="grid">
+
+        <article class="card span2" data-project="p1" data-cat="bar" tabindex="0" role="button" aria-label="바 &amp; 라운지 갤러리 열기">
+          <div class="card-media">
+            <img src="img/bar-01.jpg" alt="아치 진열장과 타공 스틸 바 — 앰버·블루 조명의 바 라운지" loading="lazy">
+            <span class="card-cat">바 · 라운지</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>바 &amp; 라운지</h3>
+            <p class="sub">아치 타공 스틸 · 네온 리본</p>
+            <p class="meta">아치 진열장 · 타공 스틸 패널 · 앰버·블루 간접등</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p2" data-cat="commercial" tabindex="0" role="button" aria-label="상업공간 · 주얼리샵 &amp; 부티크 갤러리 열기">
+          <div class="card-media">
+            <img src="img/gold-01.jpg" alt="우리동네금방 블랙 파사드 외관 — 골드 로고 사인" loading="lazy">
+            <span class="card-cat">상업공간</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>상업공간 · 주얼리샵 &amp; 쇼룸</h3>
+            <p class="sub">금방 골드 쇼케이스 · 미니멀 쇼룸 라운지</p>
+            <p class="meta">블랙 파사드 · 대리석 쇼케이스 · 플루티드 글라스</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p3" data-cat="franchise" tabindex="0" role="button" aria-label="왓더버거 프랜차이즈 공정별 시공 갤러리 열기">
+          <div class="card-media">
+            <img src="img/wtb-03.jpg" alt="왓더버거 홀 전경 — 레드 체크타일과 픽업 창구" loading="lazy">
+            <span class="card-cat">프랜차이즈</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>왓더버거 · 프랜차이즈 공정별 시공</h3>
+            <p class="sub">방수·타일 → 주방 설비 → 홀·키오스크 → 외관</p>
+            <p class="meta">백사점·화성봉담점 — 스텐 조리라인·후드 · 체크타일 마감</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p4" data-cat="beauty" tabindex="0" role="button" aria-label="해운대 민우헤어 갤러리 열기">
+          <div class="card-media">
+            <img src="img/minwoo-02.jpg" alt="해운대 민우헤어 매장 전경 — 아트월과 시술 스테이션" loading="lazy">
+            <span class="card-cat">미용실</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>해운대 민우헤어 · 뷰티 살롱</h3>
+            <p class="sub">미러 스테이션 · 스텐실 아트월</p>
+            <p class="meta">다크 우드 미러 파티션 · 무빙 스팟 · 대리석 바닥</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p5" data-cat="residence" tabindex="0" role="button" aria-label="주거 인테리어 갤러리 열기">
+          <div class="card-media">
+            <img src="img/jeju-01.jpg" alt="제주타운하우스 원목 주방과 아일랜드" loading="lazy">
+            <span class="card-cat">주거 · 타운하우스</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>주거 인테리어 · 제주타운하우스 &amp; 우드 하우스</h3>
+            <p class="sub">제주 원목 주방 · 글라스 썬룸</p>
+            <p class="meta">원목 아일랜드 · 유리 중문 · 현무암 돌담 조경</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p6" data-cat="dining" tabindex="0" role="button" aria-label="다이닝 · 오마카세 갤러리 열기">
+          <div class="card-media">
+            <img src="img/dining-02.jpg" alt="오마카세 원목 천장과 라탄 펜던트, 간접조명 선반" loading="lazy">
+            <span class="card-cat">다이닝 · 오마카세</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>다이닝 · 오마카세 &amp; 우드 카페</h3>
+            <p class="sub">원목 바 · 라탄 조명 · 격자 루버</p>
+            <p class="meta">오마카세 원목 천장 · 격자 루버 가벽 · 간살 파티션</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p7" data-cat="entertainment" tabindex="0" role="button" aria-label="더락 본점 리모델링 갤러리 열기">
+          <div class="card-media">
+            <img src="img/rock-01.jpg" alt="더락 본점 리모델링 로비 — 스터코 거벽과 포토존" loading="lazy">
+            <span class="card-cat">노래타운 · 리모델링</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>더락 본점 리모델링 · 엔터테인먼트</h3>
+            <p class="sub">스터코 거벽 포토존 · 카운터 바 · 네온 복도</p>
+            <p class="meta">핑크 토로피컬 폴리카보네이트 · 그린·퍼플 조명 · 글라스 파티션</p>
+          </div>
+        </article>
+
+        <article class="card span2" data-project="p8" data-cat="draft" tabindex="0" role="button" aria-label="3D 설계 · 스케치업 초안 갤러리 열기">
+          <div class="card-media">
+            <img src="img/draft-06.jpg" alt="유리 커튼월 근경 · 스케치업 3D 구조 모델링" loading="lazy">
+            <span class="card-cat">3D 설계</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>3D 설계 · 스케치업 초안</h3>
+            <p class="sub">실측 도면 → 스케치업 모델링 → 입체 검토</p>
+            <p class="meta">루버 파사드 · 유리 커튼월 · 바 무대 조명 트러스 · 홀 좌석 배치</p>
+          </div>
+        </article>
+
+        <article class="card span2" data-project="p11" data-cat="art" tabindex="0" role="button" aria-label="아트월 · 수작업 특수 마감 갤러리 열기">
+          <div class="card-media">
+            <img src="img/art-02.jpg" alt="레이저 타공 파티션과 블루 간접조명의 바" loading="lazy">
+            <span class="card-cat">아트월 · 특수 마감</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>아트월 · 수작업 특수 마감</h3>
+            <p class="sub">빈티지 투톤 컬러 · 입체 스터코 · 특수 미장</p>
+            <p class="meta">레이저 타공 간접조명 · 원목 각재 블록 · 투톤 타공 스틸 바 · 스텐실·특수 도장</p>
+          </div>
+        </article>
+
+        <article class="card span2" data-project="p12" data-cat="pet" tabindex="0" role="button" aria-label="펫샵 · 반려동물 부티크 갤러리 열기">
+          <div class="card-media">
+            <img src="img/boutique-01.jpg" alt="반려견 부티크 원목 아치 출입구와 블록 아트월" loading="lazy">
+            <span class="card-cat">펫샵 · 부티크</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>펫샵 · 반려동물 부티크</h3>
+            <p class="sub">원목 아치 출입구 · 수제 아트월 · 쇼윈도 조명</p>
+            <p class="meta">반달·방사형 부조 스터코 · 와이어 행잉 디스플레이 · 플라워 아치 니치 · 스텐실 기둥</p>
+          </div>
+        </article>
+
+        <article class="card span2" data-project="p13" data-cat="bakery" tabindex="0" role="button" aria-label="500 베이커리 &amp; 카페 갤러리 열기">
+          <div class="card-media">
+            <img src="img/bakery-01.jpg" alt="500 Bakery &amp; Cafe 야간 외관 — 500 간판과 조경" loading="lazy">
+            <span class="card-cat">대형 플래그십</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>500 Bakery &amp; Cafe · 대형 플래그십</h3>
+            <p class="sub">2층 규모 베이커리 · 중앙 계단 · 복층 라운지</p>
+            <p class="meta">노출콘크리트 외관 · 베이커리 쇼케이스 매대 · 웨인스코팅 라운지 · 아치 화장실</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p9" data-cat="fm" tabindex="0" role="button" aria-label="기초공정 갤러리 열기">
+          <div class="card-media">
+            <img src="img/fm-01.jpg" alt="고마스 방수 도포가 끝난 상가 바닥" loading="lazy">
+            <span class="card-cat">기초공정</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>FM 기초공정 · 방수 · 타일</h3>
+            <p class="sub">고마스 방수 · 경량 철골 · 타일</p>
+            <p class="meta">바닥·벽체 방수 · 철골 파티션 · 타일 마감</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p10" data-cat="office" tabindex="0" role="button" aria-label="오피스 · 사옥 리모델링 갤러리 열기">
+          <div class="card-media">
+            <img src="img/piwoom-01.jpg" alt="피움하우징·태종종합건설 우드 루버·메쉬 외관 리모델링" loading="lazy">
+            <span class="card-cat">오피스 · 사옥</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>오피스 · 사옥 리모델링</h3>
+            <p class="sub">피움하우징·태종종합건설 외관 · 양산 본사 스튜디오</p>
+            <p class="meta">우드 루버 · 메쉬 커튼월 외관 · 미팅룸 · 설계 데스크</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p14" data-cat="modular" tabindex="0" role="button" aria-label="컨테이너 하우스 · 모듈러 건축 갤러리 열기">
+          <div class="card-media">
+            <img src="img/container-01.jpg" alt="컨테이너 하우스 정면 — 블랙 컨테이너와 우드 루버, 우드 데크" loading="lazy">
+            <span class="card-cat">모듈러</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>컨테이너 하우스 · 모듈러 건축</h3>
+            <p class="sub">블랙 컨테이너 · 우드 루버 · 풀 폴딩도어</p>
+            <p class="meta">노출 컨테이너 골조 · 우드 루버 · 우드 데크 · ▲ 글라스</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ③-B SIGNATURE FINISHES -->
+  <section class="section sig" id="signature">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">02.5 — Signature Finishes</p>
+          <h2>맞춤 구현 가능한<br>시그니처 마감 기법</h2>
+        </div>
+        <p class="lead">같은 도면도 마감에서 격이 갈립니다. 피엔디 디자인이 현장에서 직접 익혀 온 손작업 기법을, 브랜드에 맞춰 설계·시공합니다.</p>
+      </div>
+
+      <div class="sig-grid">
+        <article class="sig-item reveal">
+          <span class="sig-no">01</span>
+          <h3>빈티지 투톤 컬러 기법</h3>
+          <p class="sig-sub">Vintage Two-tone Color</p>
+          <p class="sig-body">한 공간을 두 가지 색으로 갈라 빛과 그림자를 설계하는 기법입니다. 오렌지·코랄·딥그린 같은 레트로 팔레트에 타공 스틸·간접조명을 더해, 대비감 있는 색감과 질감으로 공간의 분위기를 한 번에 잡습니다.</p>
+          <p class="sig-tags"><span>투톤 도장</span><span>타공 스틸</span><span>간접조명 설계</span></p>
+        </article>
+
+        <article class="sig-item reveal">
+          <span class="sig-no">02</span>
+          <h3>동판 에이징 &amp; 수직 우드 루버</h3>
+          <p class="sig-sub">Aged Metal &amp; Vertical Wood Louver</p>
+          <p class="sig-body">세월이 만든 듯한 동판의 산화된 색감과, 벽면을 수직으로 세우는 원목 루버를 겹치는 마감입니다. 빛을 받는 방향마다 결이 달라져, 하이엔드 바·라운지에 깊이 있는 무드를 만듭니다.</p>
+          <p class="sig-tags"><span>동판 에이징</span><span>수직 우드 루버</span><span>메탈 기법</span></p>
+        </article>
+
+        <article class="sig-item reveal">
+          <span class="sig-no">03</span>
+          <h3>입체 스터코 &amp; 수작업 아트월</h3>
+          <p class="sig-sub">Sculpted Stucco &amp; Handmade Art Wall</p>
+          <p class="sig-body">반달 오브제와 플라워를 손으로 직접 빚어 올리는 입체 스터코, 아치형 스텐실과 특수 도장으로 완성하는 아트월입니다. 같은 문양이 하나도 없는 수작업이라, 브랜드만의 백월이 됩니다.</p>
+          <p class="sig-tags"><span>입체 스터코</span><span>스텐실·특수 도장</span><span>원목 각재 블록</span></p>
+        </article>
+      </div>
+      <p class="sig-note reveal">※ 위 기법은 상담 시 현장·예산에 맞춰 설계해 드리는 시공 가능 기법이며, 모든 사진은 피엔디 디자인 실제 시공작과 스케치업 3D 초안입니다.</p>
+    </div>
+  </section>
+
+  <!-- ④ PROCESS -->
+  <section class="section alt">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">03 — How We Work</p>
+          <h2>시공 프로세스</h2>
+        </div>
+        <p class="lead">기획부터 준공·A/S까지 한 팀이 책임지고 진행합니다. 공정별 일정과 비용을 투명하게 공유하고, 작은 하자까지 끝까지 관리합니다.</p>
+      </div>
+      <div class="process reveal">
+        <div class="step"><b>01</b><h4>기획 · 설계</h4><p>현장 실측 · 요구사항 정리<br>평면도 · 3D 시안 제작<br>자재·마감재 선정 및 견적 확정</p></div>
+        <div class="step"><b>02</b><h4>철거 · 기초공사</h4><p>기존 마감 철거<br>전기·배관·설비 공사<br>목공·방수 등 기초 작업</p></div>
+        <div class="step"><b>03</b><h4>마감공사</h4><p>타일·도장·벽지 마감<br>바닥·조명 설치<br>가구·도어·필름 시공</p></div>
+        <div class="step"><b>04</b><h4>준공 · A/S</h4><p>최종 점검 및 청소<br>고객 인계 · 하자 체크<br>준공 후 A/S 대응</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④-B QUICK ESTIMATOR -->
+  <section class="section" id="estimate">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">03.5 — Quick Estimate</p>
+          <h2>10초 간이 견적</h2>
+        </div>
+        <p class="lead">업종과 평수만 선택해 보세요. 실제 시공 단가 기준의 대략적인 예산 범위와 예상 공사 기간을 바로 확인하실 수 있습니다.</p>
+      </div>
+
+      <div class="est-box reveal">
+        <div>
+          <div class="est-group">
+            <div class="est-label">업종 선택</div>
+            <div class="est-pills" id="estType">
+              <button type="button" class="est-pill active" data-rate="185" data-name="카페·베이커리">카페 · 베이커리</button>
+              <button type="button" class="est-pill" data-rate="195" data-name="식당·주점">식당 · 주점</button>
+              <button type="button" class="est-pill" data-rate="175" data-name="프랜차이즈">프랜차이즈</button>
+              <button type="button" class="est-pill" data-rate="150" data-name="사무실·스튜디오">사무실 · 스튜디오</button>
+            </div>
+          </div>
+
+          <div class="est-group">
+            <div class="est-label">매장 평수 <span id="estPyungVal">15평</span></div>
+            <input type="range" class="est-range" id="estPyung" min="8" max="60" value="15" step="1" aria-label="매장 평수 선택">
+          </div>
+
+          <div class="est-group">
+            <div class="est-label">철거 여부</div>
+            <div class="est-pills" id="estDemo">
+              <button type="button" class="est-pill active" data-demo="0">신축 · 공실 (철거 없음)</button>
+              <button type="button" class="est-pill" data-demo="25">기존 매장 철거 포함</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="est-result">
+          <p class="eyebrow">Estimated Budget</p>
+          <div class="est-price" id="estOut">2,500 ~ 3,100만 원</div>
+          <p class="est-meta" id="estMeta">카페·베이커리 · 15평 · 예상 공사 기간 약 3~4주<br>부산 · 양산 · 김해 · 울산 무료 현장 실측 가능</p>
+          <div class="est-cta">
+            <a class="primary" href="tel:010-5012-2209">📞 010-5012-2209 바로 전화</a>
+            <a class="ghost" id="estSms" href="sms:010-5012-2209">💬 계산 결과로 문자 상담</a>
+          </div>
+          <p class="est-disc">※ 현장 컨디션과 자재 사양에 따라 달라지는 참고용 기준이며, 정확한 견적은 무료 현장 실측 후 안내드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="eyebrow">04 — Contact</p>
+      <h2>Let's build<br>your brand.</h2>
+      <p class="kor">브랜드의 정체성을 공간으로 표현합니다. 프랜차이즈 신규 매장과 리뉴얼 디자인 협업을 제안합니다.</p>
+
+      <div class="actions">
+        <a class="btn fill" href="tel:010-5012-2209">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5c0-.6.4-1 1-1h3l1.6 4-2 1.4a12 12 0 0 0 5 5l1.4-2 4 1.6v3c0 .6-.4 1-1 1A15 15 0 0 1 4 5z" stroke-linejoin="round"/></svg>
+          010-5012-2209 전화하기
+        </a>
+        <a class="btn line" href="sms:010-5012-2209">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" stroke-linejoin="round"/></svg>
+          문자로 상담하기
+        </a>
+        <a class="btn line" href="mailto:younn89688@gmail.com?subject=P%26D%20DESIGN%20%EC%8B%9C%EA%B3%B5%C2%B7%EA%B2%AC%EC%A0%81%20%EB%AC%B8%EC%9D%98&amp;body=P%26D%20DESIGN%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC%20%EB%B3%B4%EA%B3%A0%20%EC%8B%9C%EA%B3%B5%C2%B7%EA%B2%AC%EC%A0%81%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A-%20%EC%83%81%ED%98%B8%2F%EB%B8%8C%EB%9E%9C%EB%93%9C%3A%0A-%20%EC%A7%80%EC%97%AD%3A%0A-%20%ED%8F%89%EC%88%98%3A%0A-%20%ED%9D%AC%EB%A7%9D%20%EC%98%A4%ED%94%88%EC%9D%BC%3A%0A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%20">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M4 7l8 6 8-6" stroke-linecap="round"/></svg>
+          이메일 보내기
+        </a>
+        <a class="btn line" href="https://blog.naver.com/younn889688" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 15V9l4.5 3.6L16.5 9v6" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 10h17" stroke-linecap="round"/></svg>
+          네이버 블로그
+        </a>
+      </div>
+
+      <dl class="info">
+        <div class="info-row"><dt>대표</dt><dd>윤진흥</dd></div>
+        <div class="info-row"><dt>전화</dt><dd><a href="tel:010-5012-2209">010-5012-2209</a></dd></div>
+        <div class="info-row"><dt>문자</dt><dd><a href="sms:010-5012-2209">010-5012-2209 로 문자 상담</a></dd></div>
+        <div class="info-row"><dt>이메일</dt><dd><a href="mailto:younn89688@gmail.com">younn89688@gmail.com</a></dd></div>
+        <div class="info-row"><dt>블로그</dt><dd><a href="https://blog.naver.com/younn889688" target="_blank" rel="noopener">blog.naver.com/younn889688</a></dd></div>
+        <div class="info-row"><dt>주소</dt><dd>경남 양산시 물금읍 백호2길 24-8, 1층</dd></div>
+        <div class="info-row"><dt>분야</dt><dd>상업공간 · 프랜차이즈 · 주거 인테리어 설계 · 시공</dd></div>
+      </dl>
+
+      <div class="foot">
+        <span>P&amp;D Design · Interior Design &amp; Construction</span>
+        <span>© 2026 P&amp;D Design</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ⑥ LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="프로젝트 사진 갤러리" aria-hidden="true">
+  <div class="lb-top">
+    <div class="lb-title" id="lbTitle">프로젝트<span>Selected Work</span></div>
+    <button class="lb-close" id="lbClose" aria-label="갤러리 닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="">
+    <button class="lb-arrow prev" id="lbPrev" aria-label="이전 사진">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="lb-arrow next" id="lbNext" aria-label="다음 사진">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+  <div class="lb-foot">
+    <div class="lb-info">
+      <span id="lbCap">—</span>
+      <span class="lb-count" id="lbCount">01 / 01</span>
+    </div>
+    <div class="lb-thumbs" id="lbThumbs"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ── gallery data ─────────────────────────────────────── */
+  var PROJECTS = {
+    p1:{title:'바 & 라운지', sub:'아치 타공 스틸 · 네온 리본', imgs:[
+      ['img/bar-01.jpg','아치 진열장 · 앰버 조명'],
+      ['img/bar-02.jpg','네온 사인 · 아치 선반 정면'],
+      ['img/bar-06.jpg','네온 아치 입구 · 백바 진열'],
+      ['img/bar-07.jpg','퍼플 바 · 카운터 스툴'],
+      ['img/bar-08.jpg','바 카운터 · 블루 스툴 (완공)'],
+      ['img/bar-09.jpg','라운지 홀 · 부스 소파 (완공)'],
+      ['img/bar-11.jpg','라이브 무대 · 아치 트러스 (완공)']
+    ]},
+    p2:{title:'상업공간 · 주얼리샵 & 쇼룸', sub:'금방 골드 쇼케이스 · 미니멀 쇼룸 라운지', imgs:[
+      ['img/gold-01.jpg','우리동네금방 · 블랙 파사드'],
+      ['img/gold-02.jpg','금방 골드 쇼케이스 · 대리석 내부'],
+      ['img/beauty-03.jpg','골드 타공 컬럼 · 주얼리샵'],
+      ['img/cafe-01.jpg','플루티드 글라스 파티션 · 유럽미장'],
+      ['img/cafe-03.jpg','무몰딩 히든도어 · 곡선 우드월'],
+      ['img/wood-01.jpg','6구 펜던트 · 곡선 바'],
+      ['img/wood-02.jpg','곡선 우드 파티션 · 라운지 소파'],
+      ['img/show-02.jpg','스파이럴 계단 · 쇼룸 홀'],
+      ['img/studio-01.jpg','울산 발레학원 · 전면 거울·라인조명 연습실'],
+      ['img/studio-02.jpg','울산 발레학원 · 스틸 유리 파티션']
+    ]},
+    p3:{title:'왓더버거 · 프랜차이즈 공정별 시공', sub:'방수·타일 → 주방 설비 → 홀·키오스크 → 외관', imgs:[
+      ['img/fm-01.jpg','01 기초 · 바닥 방수 도포'],
+      ['img/wtb-01.jpg','02 주방 스텐 조리라인 · 후드'],
+      ['img/wtb-02.jpg','03 픽업존 · 키오스크'],
+      ['img/wtb-03.jpg','04 바 · 홀 전경'],
+      ['img/wtb-04.jpg','05 백사점 외관'],
+      ['img/wtb-05.jpg','06 화성봉담점 외관']
+    ]},
+    p4:{title:'해운대 민우헤어 · 뷰티 살롱', sub:'미러 스테이션 · 스텐실 아트월', imgs:[
+      ['img/minwoo-01.jpg','미러 스테이션 · 다크 우드 파티션'],
+      ['img/minwoo-02.jpg','아트월 · 시술 스테이션 전경'],
+      ['img/minwoo-03.jpg','리셉션 카운터 · 쇼윈도'],
+      ['img/minwoo-04.jpg','미러 컴럼 · 무빙 스팟']
+    ]},
+    p5:{title:'주거 인테리어 · 제주타운하우스 & 우드 하우스', sub:'제주 원목 주방 · 글라스 썬룸 · 현무암 조경', imgs:[
+      ['img/jeju-01.jpg','제주타운하우스 · 원목 주방·아일랜드'],
+      ['img/jeju-02.jpg','주방·다용도실 유리 중문'],
+      ['img/jeju-03.jpg','글라스 썬룸 · 외관'],
+      ['img/jeju-04.jpg','현무암 돌담 · 조경'],
+      ['img/jeju-05.jpg','모던 외관 전경'],
+      ['img/residence-01.jpg','화이트 간접등 · 템바보드 거실'],
+      ['img/residence-04.jpg','테라스 폴딩도어 · 우드 데크']
+    ]},
+    p6:{title:'다이닝 · 오마카세 & 우드 카페', sub:'원목 바 · 라탄 조명 · 격자 루버', imgs:[
+      ['img/dining-02.jpg','오마카세 원목 천장 · 라탄 펜던트'],
+      ['img/dining-03.jpg','격자 루버 가벽 · 우드 벤치'],
+      ['img/dining-01.jpg','아치 몰딩 우드 카페']
+    ]},
+    p7:{title:'더락 본점 리모델링 · 엔터테인먼트', sub:'스터코 거벽 포토존 · 카운터 바 · 네온 복도', imgs:[
+      ['img/rock-01.jpg','로비 포토존 · 스터코 거벽'],
+      ['img/rock-02.jpg','로비 전경 · 카운터와 벤치'],
+      ['img/rock-03.jpg','더락 노래타운 카운터 · 바'],
+      ['img/rock-06.jpg','핑크 토로피컬 폴리카보네이트'],
+      ['img/rock-04.jpg','퍼플 네온 복도'],
+      ['img/rock-05.jpg','그린·퍼플 글라스 복도']
+    ]},
+    p8:{title:'3D 설계 · 스케치업 초안', sub:'실측 도면 · 스케치업 모델링 · 입체 검토', imgs:[
+      ['img/draft-06.jpg','유리 커튼월 근경 · 결구 확인'],
+      ['img/draft-07.jpg','바·라운지 무대 LED · 조명 트러스 3D'],
+      ['img/draft-08.jpg','바 홀 좌석 · 카운터 배치 3D'],
+      ['img/draft-09.jpg','VISION 스터디카페 · 루버 파사드 3D']
+    ]},
+    p9:{title:'FM 기초공정 · 방수 · 타일', sub:'고마스 방수 · 경량 철골 · 타일', imgs:[
+      ['img/fm-01.jpg','고마스 방수 · 바닥 도포'],
+      ['img/fm-02.jpg','방수 모서리 · 벽체 도포'],
+      ['img/fm-03.jpg','욕실 타일 · 배관 마감'],
+      ['img/fm-04.jpg','경량 철골 파티션 시공']
+    ]},
+    p14:{title:'컨테이너 하우스 · 모듈러 건축', sub:'블랙 컨테이너 · 우드 루버 · 풀 폴딩도어', imgs:[
+      ['img/container-01.jpg','정면 · 우드 데크'],
+      ['img/container-02.jpg','우드 루버 · 풀 폴딩도어']
+    ]},
+    p10:{title:'오피스 · 사옥 리모델링', sub:'피움하우징·태종종합건설 외관 · 양산 본사 스튜디오', imgs:[
+      ['img/piwoom-01.jpg','피움하우징 · 우드 루버·메쉬 외관'],
+      ['img/office-01.jpg','미팅룸 — 상담 · 도면 리뷰'],
+      ['img/office-02.jpg','설계 스튜디오 · 작업 데스크'],
+      ['img/office-03.jpg','출입구 간판']
+    ]},
+    p13:{title:'500 Bakery & Cafe · 대형 플래그십', sub:'2층 베이커리 · 중앙 계단 · 복층 라운지', imgs:[
+      ['img/bakery-01.jpg','야간 외관 · 500 간판과 조경'],
+      ['img/bakery-02.jpg','ORDER 카운터'],
+      ['img/bakery-03.jpg','중앙 계단 · 베이커리 쇼케이스 매대'],
+      ['img/bakery-04.jpg','웨인스코팅 · 라운지'],
+      ['img/bakery-05.jpg','2층 복층 라운지'],
+      ['img/bakery-06.jpg','노출콘크리트 아치 화장실']
+    ]},
+    p11:{title:'아트월 · 수작업 특수 마감', sub:'빈티지 투톤 컬러 · 입체 스터코 · 특수 미장', imgs:[
+      ['img/art-02.jpg','레이저 타공 파티션 · 블루 간접조명 바'],
+      ['img/art-03.jpg','원목 각재 입체 블록 아트월'],
+      ['img/art-06.jpg','빈티지 투톤 컬러 · 타공 스틸 바'],
+      ['img/art-05.jpg','아치형 스텐실 · 플라워 아트월'],
+      ['img/art-04.jpg','스텐실 기둥 · 펜던트 조명'],
+      ['img/art-07.jpg','수작업 스텐실 · 나비 부조 · 투톤 조명']
+    ]},
+    p12:{title:'펫샵 · 반려동물 부티크', sub:'원목 아치 출입구 · 수제 아트월 · 쇼윈도 조명', imgs:[
+      ['img/boutique-01.jpg','부티크 · 원목 아치 출입구·블록 아트월'],
+      ['img/dogart-01.jpg','입체 방사형 부조 아트월'],
+      ['img/dogart-02.jpg','반달 오브제 · 와이어 행잉 디스플레이'],
+      ['img/dogart-03.jpg','아치형 간접조명 · 플라워 아트 니치'],
+      ['img/pet-01.jpg','아치형 카운터 · 유리 부스'],
+      ['img/pet-02.jpg','반려견 의류 진열']
+    ]}
+  };
+
+  /* ── top bar + progress ───────────────────────────────── */
+  var topbar = document.getElementById('topbar');
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    topbar.classList.toggle('scrolled', y > window.innerHeight * 0.72);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? Math.min(100, (y / h) * 100) : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* ── hero slider ──────────────────────────────────────── */
+  var hero = document.getElementById('hero');
+  var slides = Array.prototype.slice.call(hero.querySelectorAll('.hero-slide'));
+  var rail = document.getElementById('heroRail');
+  var capBox = document.getElementById('heroCap');
+  var capKicker = document.getElementById('capKicker');
+  var capName = document.getElementById('capName');
+  var capMeta = document.getElementById('capMeta');
+  var hbName = document.getElementById('hbName');
+  var idx = 0, timer = null, DUR = 6500;
+
+  slides.forEach(function(s, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = String(i + 1);
+    b.setAttribute('aria-label', (i + 1) + '번 프로젝트 — ' + s.dataset.name.replace(/&amp;/g,'&'));
+    b.addEventListener('click', function(){ go(i); restart(); });
+    rail.appendChild(b);
+    if(i < slides.length - 1){
+      var dot = document.createElement('i');
+      dot.textContent = '·';
+      dot.setAttribute('aria-hidden','true');
+      rail.appendChild(dot);
+    }
+  });
+  var railBtns = Array.prototype.slice.call(rail.querySelectorAll('button'));
+  var swapped = false;
+
+  function writeCap(){
+    var s = slides[idx];
+    capKicker.innerHTML = s.dataset.kicker;
+    capName.textContent = s.dataset.name;
+    capMeta.textContent = s.dataset.meta;
+    hbName.innerHTML = s.dataset.short;
+  }
+  function paint(){
+    slides.forEach(function(s, i){ s.classList.toggle('is-on', i === idx); });
+    railBtns.forEach(function(b, i){
+      b.classList.toggle('is-on', i === idx);
+      b.setAttribute('aria-current', i === idx ? 'true' : 'false');
+    });
+    if(!swapped){
+      swapped = true;
+      writeCap();
+      return;
+    }
+    capBox.classList.add('swap');
+    window.setTimeout(function(){
+      writeCap();
+      capBox.classList.remove('swap');
+    }, reduce ? 0 : 260);
+  }
+  function go(i){
+    idx = (i + slides.length) % slides.length;
+    paint();
+  }
+  function next(){ go(idx + 1); }
+  function prev(){ go(idx - 1); }
+  function start(){
+    if(reduce || timer) return;
+    timer = setInterval(function(){
+      if(document.hidden) return;
+      next();
+    }, DUR);
+  }
+  function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+  function restart(){ stop(); start(); }
+
+  /* swipe + keys */
+  var sx = 0, sy = 0, swiping = false;
+  hero.addEventListener('pointerdown', function(e){
+    if(e.target.closest('button,a')) return;
+    sx = e.clientX; sy = e.clientY; swiping = true;
+  }, {passive:true});
+  hero.addEventListener('pointerup', function(e){
+    if(!swiping) return; swiping = false;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    if(Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.3){
+      if(dx < 0) next(); else prev();
+      restart();
+    }
+  }, {passive:true});
+  hero.addEventListener('pointercancel', function(){ swiping = false; }, {passive:true});
+  hero.addEventListener('mouseenter', stop);
+  hero.addEventListener('mouseleave', function(){ if(!document.hidden) start(); });
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) stop(); else start(); });
+
+  paint(); start();
+
+  /* ── portfolio cards ──────────────────────────────────── */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+
+  /* ── lightbox ─────────────────────────────────────────── */
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lbImg');
+  var lbTitle = document.getElementById('lbTitle');
+  var lbCap = document.getElementById('lbCap');
+  var lbCount = document.getElementById('lbCount');
+  var lbThumbs = document.getElementById('lbThumbs');
+  var stage = document.getElementById('lbStage');
+  var current = null, pos = 0, lastFocus = null;
+
+  function render(){
+    var p = PROJECTS[current];
+    var item = p.imgs[pos];
+    lbCap.textContent = item[1];
+    lbCount.textContent = ('0' + (pos + 1)).slice(-2) + ' / ' + ('0' + p.imgs.length).slice(-2);
+    lbImg.classList.remove('ready');
+    var tmp = new Image();
+    tmp.onload = function(){
+      lbImg.src = item[0];
+      lbImg.alt = p.title + ' — ' + item[1];
+      requestAnimationFrame(function(){ lbImg.classList.add('ready'); });
+    };
+    tmp.src = item[0];
+    Array.prototype.forEach.call(lbThumbs.children, function(t, i){
+      t.setAttribute('aria-current', i === pos ? 'true' : 'false');
+    });
+    var active = lbThumbs.children[pos];
+    if(active && active.scrollIntoView){
+      active.scrollIntoView({block:'nearest', inline:'center', behavior: reduce ? 'auto' : 'smooth'});
+    }
+    /* preload neighbour */
+    var nx = p.imgs[(pos + 1) % p.imgs.length];
+    if(nx){ var pi = new Image(); pi.src = nx[0]; }
+  }
+  function openLb(key){
+    current = key; pos = 0;
+    var p = PROJECTS[key];
+    lbTitle.innerHTML = p.title + '<span>' + p.sub + '</span>';
+    lbThumbs.innerHTML = '';
+    p.imgs.forEach(function(it, i){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.style.backgroundImage = 'url("' + it[0] + '")';
+      b.setAttribute('aria-label', it[1] + ' 보기');
+      b.addEventListener('click', function(){ pos = i; render(); });
+      lbThumbs.appendChild(b);
+    });
+    lastFocus = document.activeElement;
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+    document.body.classList.add('lock');
+    render();
+    document.getElementById('lbClose').focus({preventScroll:true});
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden','true');
+    document.body.classList.remove('lock');
+    if(lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+  }
+  function step(d){
+    if(!current) return;
+    var n = PROJECTS[current].imgs.length;
+    pos = (pos + d + n) % n;
+    render();
+  }
+
+  document.getElementById('lbClose').addEventListener('click', closeLb);
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); step(1); });
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); step(-1); });
+  lb.addEventListener('click', function(e){
+    if(suppressClick){ suppressClick = false; return; }
+    if(e.target === lb || e.target === stage) closeLb();
+  });
+
+  var lx = 0, ly = 0, lsw = false, suppressClick = false;
+  stage.addEventListener('pointerdown', function(e){ lx = e.clientX; ly = e.clientY; lsw = true; }, {passive:true});
+  stage.addEventListener('pointerup', function(e){
+    if(!lsw) return; lsw = false;
+    var dx = e.clientX - lx, dy = e.clientY - ly;
+    if(Math.abs(dx) > 10 || Math.abs(dy) > 10) suppressClick = true;
+    if(Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.2){ step(dx < 0 ? 1 : -1); }
+  }, {passive:true});
+
+  cards.forEach(function(card){
+    function open(){ openLb(card.dataset.project); }
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); }
+    });
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape'){ closeLb(); }
+    else if(e.key === 'ArrowRight'){ step(1); }
+    else if(e.key === 'ArrowLeft'){ step(-1); }
+    else if(e.key === 'Tab'){
+      var f = lb.querySelectorAll('button, [tabindex]:not([tabindex="-1"])');
+      if(!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ── reveal on scroll ─────────────────────────────────── */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ── marquee: duplicate for seamless loop ─────────────── */
+  var mq = document.getElementById('marquee');
+  if(mq) mq.innerHTML = mq.innerHTML + mq.innerHTML;
+
+  /* ── before/after compare slider ──────────────────────── */
+  var baWrap = document.getElementById('baWrap');
+  var baBefore = document.getElementById('baBefore');
+  var baBeforeImg = document.getElementById('baBeforeImg');
+  var baHandle = document.getElementById('baHandle');
+  if(baWrap && baBefore && baBeforeImg && baHandle){
+    var baPct = 50, baDrag = false;
+    function syncBaWidth(){ baBeforeImg.style.width = baWrap.clientWidth + 'px'; }
+    function setBa(p){
+      baPct = Math.max(5, Math.min(95, p));
+      baBefore.style.width = baPct + '%';
+      baHandle.style.left = baPct + '%';
+      baWrap.setAttribute('aria-valuenow', Math.round(baPct));
+    }
+    function moveBa(clientX){
+      var r = baWrap.getBoundingClientRect();
+      if(r.width > 0) setBa(((clientX - r.left) / r.width) * 100);
+    }
+    syncBaWidth();
+    window.addEventListener('resize', syncBaWidth);
+    baWrap.addEventListener('pointerdown', function(e){
+      baDrag = true; moveBa(e.clientX);
+      if(baWrap.setPointerCapture) baWrap.setPointerCapture(e.pointerId);
+    });
+    baWrap.addEventListener('pointermove', function(e){ if(baDrag) moveBa(e.clientX); });
+    baWrap.addEventListener('pointerup', function(){ baDrag = false; });
+    baWrap.addEventListener('pointercancel', function(){ baDrag = false; });
+    baWrap.addEventListener('keydown', function(e){
+      if(e.key === 'ArrowLeft'){ e.preventDefault(); setBa(baPct - 5); }
+      else if(e.key === 'ArrowRight'){ e.preventDefault(); setBa(baPct + 5); }
+    });
+  }
+
+  /* ── quick estimator ──────────────────────────────────── */
+  var estType = document.getElementById('estType');
+  var estDemo = document.getElementById('estDemo');
+  var estPyung = document.getElementById('estPyung');
+  var estPyungVal = document.getElementById('estPyungVal');
+  var estOut = document.getElementById('estOut');
+  var estMeta = document.getElementById('estMeta');
+  if(estType && estDemo && estPyung){
+    var curRate = 185, curType = '카페·베이커리', curDemo = 0;
+    var estSms = document.getElementById('estSms');
+    function calcEst(){
+      var p = parseInt(estPyung.value, 10) || 15;
+      estPyungVal.textContent = p + '평';
+      var base = p * (curRate + curDemo);
+      var low = Math.round((base * 0.9) / 100) * 100;
+      var high = Math.round((base * 1.12) / 100) * 100;
+      var weeks = p <= 15 ? '3~4주' : (p <= 30 ? '4~5주' : '5~7주');
+      estOut.textContent = low.toLocaleString() + ' ~ ' + high.toLocaleString() + '만 원';
+      estMeta.innerHTML = curType + ' · ' + p + '평 · 예상 공사 기간 약 ' + weeks + '<br>부산 · 양산 · 김해 · 울산 무료 현장 실측 가능';
+      if(estSms){
+        var msg = 'P&D DESIGN 홈페이지 견적 계산기 결과로 상담 신청합니다.\n'
+          + '· 업종: ' + curType + '\n'
+          + '· 평수: ' + p + '평' + (curDemo ? ' (기존 매장 철거 포함)' : '') + '\n'
+          + '· 예상 범위: ' + low.toLocaleString() + ' ~ ' + high.toLocaleString() + '만 원\n'
+          + '· 희망 오픈일 / 현장 주소: \n'
+          + '· 성함: ';
+        estSms.href = 'sms:010-5012-2209?&body=' + encodeURIComponent(msg);
+      }
+    }
+    estType.addEventListener('click', function(e){
+      var b = e.target.closest('.est-pill'); if(!b) return;
+      Array.prototype.forEach.call(estType.children, function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      curRate = parseInt(b.dataset.rate, 10); curType = b.dataset.name;
+      calcEst();
+    });
+    estDemo.addEventListener('click', function(e){
+      var b = e.target.closest('.est-pill'); if(!b) return;
+      Array.prototype.forEach.call(estDemo.children, function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      curDemo = parseInt(b.dataset.demo, 10);
+      calcEst();
+    });
+    estPyung.addEventListener('input', calcEst);
+    calcEst();
+  }
+
+  /* ── smooth anchor (with fixed header offset) ─────────── */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id === '#' || id.length < 2) return;
+      var t = document.querySelector(id);
+      if(!t) return;
+      e.preventDefault();
+      var off = (topbar.offsetHeight || 60) + 4;
+      var top = t.getBoundingClientRect().top + window.scrollY - off;
+      window.scrollTo({top: top, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
