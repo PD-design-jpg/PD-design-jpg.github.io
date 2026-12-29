@@ -215,47 +215,39 @@
   .hero.is-ready .hero__cta{transition-delay:.50s}
   .hero.is-ready .hero__cue{transition-delay:.62s}
 
-  /* 좁은 화면·세로형 화면: 영상(상단 42svh) + 딥차콜 패널(하단 카피) */
+  /* 좁은 화면·세로형 화면: PC와 같은 풀스크린 영상 Hero — 상단 로고, 하단 카피·버튼, 은은한 스크림 */
   @media (max-width:760px), (max-aspect-ratio: 1/1){
-    .hero{min-height:0;display:flex;flex-direction:column;background:var(--hero-ink)}
-    .hero__media{position:relative;inset:auto;flex:0 0 auto;width:100%;height:clamp(280px,42svh,440px);overflow:hidden}
-    .hero__video{object-position:48% 50%}
-    .hero__media::after{
-      content:"";position:absolute;left:0;right:0;bottom:0;height:30px;pointer-events:none;
-      background:linear-gradient(to bottom, rgba(14,12,10,0), var(--hero-ink) 96%);
-    }
+    .hero{background-position:35% 45%}
+    .hero__video{object-position:35% 45%}
     .hero__scrim{
-      inset:0 0 auto 0;height:clamp(280px,42svh,440px);
-      background:linear-gradient(to bottom, rgba(12,10,9,.26) 0%, rgba(12,10,9,.05) 9%, rgba(12,10,9,0) 20%);
+      background:
+        linear-gradient(to bottom, rgba(12,10,9,.68) 0%, rgba(12,10,9,.54) 3%, rgba(12,10,9,.36) 7%, rgba(12,10,9,.15) 11%, rgba(12,10,9,0) 16%),
+        linear-gradient(to top, rgba(12,10,9,.93) 0%, rgba(12,10,9,.88) 9%, rgba(12,10,9,.76) 18%, rgba(12,10,9,.56) 28%, rgba(12,10,9,.32) 38%, rgba(12,10,9,.12) 48%, rgba(12,10,9,0) 58%);
     }
     .hero__ui{
-      flex:1 1 auto;height:auto;min-height:0;justify-content:center;gap:clamp(20px,3.2svh,34px);
-      padding:clamp(20px,3svh,30px) 24px calc(24px + env(safe-area-inset-bottom));
+      padding:calc(18px + env(safe-area-inset-top)) 22px calc(30px + env(safe-area-inset-bottom));
     }
     .hero__top .nav{display:none}
     .brand__mark{height:24px}
-    .brand__name{font-size:15.5px}
+    .brand__name{font-size:15px}
     .brand__kr{font-size:8px}
     .hero__bottom{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;width:100%}
     .hero__copy{max-width:100%;width:100%}
-    .hero__eyebrow{font-size:9px;letter-spacing:.32em;margin-bottom:12px}
-    .hero__title{font-size:clamp(28px,8.2vw,36px);line-height:1.24}
-    .hero__sub{margin-top:12px;font-size:13px}
-    .hero__cta{margin-top:18px;gap:8px}
-    .hero__btn{height:46px;padding:0 18px;font-size:13px}
+    .hero__eyebrow,.hero__sub{display:none}
+    .hero__title{font-size:clamp(30px,8.6vw,40px);line-height:1.24}
+    .hero__cta{margin-top:22px;gap:8px}
+    .hero__btn{height:48px;padding:0 19px;font-size:13.5px}
     .hero__cue{display:none}
   }
 
-  /* 태블릿 세로(≥600px)에서는 상단 영상·하단 카피를 조금 더 크게 */
+  /* 태블릿 세로(≥600px)에서는 풀스크린 그대로, 로고·카피·버튼만 조금 더 크게 */
   @media (min-width:600px) and (max-aspect-ratio: 1/1){
-    .hero__ui{padding-left:clamp(32px,6vw,72px);padding-right:clamp(32px,6vw,72px);gap:clamp(26px,4svh,44px)}
+    .hero__ui{padding-left:clamp(32px,6vw,72px);padding-right:clamp(32px,6vw,72px)}
     .brand__mark{height:28px}
     .brand__name{font-size:18px}
     .brand__kr{font-size:9px}
-    .hero__eyebrow{font-size:10px}
     .hero__title{font-size:clamp(34px,5vw,52px)}
-    .hero__sub{font-size:15px}
-    .hero__btn{height:50px;padding:0 22px;font-size:14px}
+    .hero__btn{height:52px;padding:0 24px;font-size:14.5px}
   }
 
   /* 4:3 등 비교적 좁은 가로 화면: 모형 왼쪽 벽과 겹치지 않게 카피 폭·크기 축소 */
@@ -389,30 +381,6 @@
   .sig-tags span{font-size:10px;letter-spacing:.06em;padding:5px 10px;border-radius:999px;background:var(--beige);color:var(--goldink);border:1px solid var(--line-soft)}
   .sig-note{margin-top:clamp(18px,2.6vw,26px);font-size:11px;color:var(--muted);line-height:1.75;word-break:keep-all}
 
-  /* ── quick estimator ───────────────────────────────────── */
-  .est-box{display:grid;gap:30px;background:#fff;border:1px solid var(--line);padding:clamp(22px,4vw,44px);border-radius:2px}
-  @media(min-width:880px){.est-box{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}}
-  .est-group{margin-bottom:24px}
-  .est-group:last-child{margin-bottom:0}
-  .est-label{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:600;margin-bottom:11px;color:var(--char);letter-spacing:.02em}
-  .est-label span{color:var(--goldink);font-family:var(--serif);font-size:18px;letter-spacing:.02em}
-  .est-pills{display:flex;flex-wrap:wrap;gap:8px}
-  .est-pill{padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:500;transition:.25s var(--ease)}
-  .est-pill:hover{color:var(--char);border-color:rgba(47,42,38,.28)}
-  .est-pill.active{background:var(--char);color:var(--cream);border-color:var(--char)}
-  .est-range{width:100%;accent-color:var(--gold);height:6px;cursor:pointer}
-  .est-result{background:var(--beige);padding:clamp(22px,3.4vw,34px);border-radius:2px;border:1px solid var(--line)}
-  .est-result .eyebrow{margin-bottom:10px}
-  .est-price{font-family:var(--serif-kr);font-size:clamp(26px,3.8vw,36px);font-weight:400;color:var(--char);line-height:1.25}
-  .est-meta{margin-top:12px;font-size:12.5px;color:var(--muted);line-height:1.75}
-  .est-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-  .est-cta a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-size:12.5px;font-weight:600;transition:.25s}
-  .est-cta .primary{background:var(--char);color:var(--cream)}
-  .est-cta .primary:hover{background:var(--gold)}
-  .est-cta .ghost{border:1px solid rgba(47,42,38,.2);color:var(--char);background:transparent}
-  .est-cta .ghost:hover{border-color:var(--char)}
-  .est-disc{margin-top:14px;font-size:10.5px;color:var(--muted);line-height:1.6}
-
   /* ── contact ───────────────────────────────────────────── */
   .contact{background:var(--taupe);color:var(--cream);padding-top:clamp(68px,9vw,128px)}
   .contact .eyebrow{color:var(--gold)}
@@ -493,6 +461,9 @@
     .hero__cue i{animation:none}
     .hero__media::after{display:none}
   }
+  @media (prefers-reduced-motion:reduce) and (max-width:760px), (prefers-reduced-motion:reduce) and (max-aspect-ratio: 1/1){
+    .hero__media{background-position:35% 45%}
+  }
 </style>
 </head>
 <body>
@@ -507,7 +478,6 @@
   </a>
   <nav class="nav" aria-label="주요 메뉴">
     <a href="#works">Projects</a>
-    <a href="#estimate">10초 견적</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="progress" id="progress"></div>
@@ -536,7 +506,6 @@
         </a>
         <nav class="nav" aria-label="주요 메뉴" data-rise>
           <a href="#works">Projects</a>
-          <a href="#estimate">10초 견적</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
@@ -888,57 +857,6 @@
         <div class="step"><b>02</b><h4>철거 · 기초공사</h4><p>기존 마감 철거<br>전기·배관·설비 공사<br>목공·방수 등 기초 작업</p></div>
         <div class="step"><b>03</b><h4>마감공사</h4><p>타일·도장·벽지 마감<br>바닥·조명 설치<br>가구·도어·필름 시공</p></div>
         <div class="step"><b>04</b><h4>준공 · A/S</h4><p>최종 점검 및 청소<br>고객 인계 · 하자 체크<br>준공 후 A/S 대응</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ④-B QUICK ESTIMATOR -->
-  <section class="section" id="estimate">
-    <div class="container">
-      <div class="sec-head reveal">
-        <div>
-          <p class="eyebrow">03.5 — Quick Estimate</p>
-          <h2>10초 간이 견적</h2>
-        </div>
-        <p class="lead">업종과 평수만 선택해 보세요. 실제 시공 단가 기준의 대략적인 예산 범위와 예상 공사 기간을 바로 확인하실 수 있습니다.</p>
-      </div>
-
-      <div class="est-box reveal">
-        <div>
-          <div class="est-group">
-            <div class="est-label">업종 선택</div>
-            <div class="est-pills" id="estType">
-              <button type="button" class="est-pill active" data-rate="185" data-name="카페·베이커리">카페 · 베이커리</button>
-              <button type="button" class="est-pill" data-rate="195" data-name="식당·주점">식당 · 주점</button>
-              <button type="button" class="est-pill" data-rate="175" data-name="프랜차이즈">프랜차이즈</button>
-              <button type="button" class="est-pill" data-rate="150" data-name="사무실·스튜디오">사무실 · 스튜디오</button>
-            </div>
-          </div>
-
-          <div class="est-group">
-            <div class="est-label">매장 평수 <span id="estPyungVal">15평</span></div>
-            <input type="range" class="est-range" id="estPyung" min="8" max="60" value="15" step="1" aria-label="매장 평수 선택">
-          </div>
-
-          <div class="est-group">
-            <div class="est-label">철거 여부</div>
-            <div class="est-pills" id="estDemo">
-              <button type="button" class="est-pill active" data-demo="0">신축 · 공실 (철거 없음)</button>
-              <button type="button" class="est-pill" data-demo="25">기존 매장 철거 포함</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="est-result">
-          <p class="eyebrow">Estimated Budget</p>
-          <div class="est-price" id="estOut">2,500 ~ 3,100만 원</div>
-          <p class="est-meta" id="estMeta">카페·베이커리 · 15평 · 예상 공사 기간 약 3~4주<br>부산 · 양산 · 김해 · 울산 무료 현장 실측 가능</p>
-          <div class="est-cta">
-            <a class="primary" href="tel:010-5012-2209">📞 010-5012-2209 바로 전화</a>
-            <a class="ghost" id="estSms" href="sms:010-5012-2209">💬 계산 결과로 문자 상담</a>
-          </div>
-          <p class="est-disc">※ 현장 컨디션과 자재 사양에 따라 달라지는 참고용 기준이며, 정확한 견적은 무료 현장 실측 후 안내드립니다.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -1311,53 +1229,6 @@
       if(e.key === 'ArrowLeft'){ e.preventDefault(); setBa(baPct - 5); }
       else if(e.key === 'ArrowRight'){ e.preventDefault(); setBa(baPct + 5); }
     });
-  }
-
-  /* ── quick estimator ──────────────────────────────────── */
-  var estType = document.getElementById('estType');
-  var estDemo = document.getElementById('estDemo');
-  var estPyung = document.getElementById('estPyung');
-  var estPyungVal = document.getElementById('estPyungVal');
-  var estOut = document.getElementById('estOut');
-  var estMeta = document.getElementById('estMeta');
-  if(estType && estDemo && estPyung){
-    var curRate = 185, curType = '카페·베이커리', curDemo = 0;
-    var estSms = document.getElementById('estSms');
-    function calcEst(){
-      var p = parseInt(estPyung.value, 10) || 15;
-      estPyungVal.textContent = p + '평';
-      var base = p * (curRate + curDemo);
-      var low = Math.round((base * 0.9) / 100) * 100;
-      var high = Math.round((base * 1.12) / 100) * 100;
-      var weeks = p <= 15 ? '3~4주' : (p <= 30 ? '4~5주' : '5~7주');
-      estOut.textContent = low.toLocaleString() + ' ~ ' + high.toLocaleString() + '만 원';
-      estMeta.innerHTML = curType + ' · ' + p + '평 · 예상 공사 기간 약 ' + weeks + '<br>부산 · 양산 · 김해 · 울산 무료 현장 실측 가능';
-      if(estSms){
-        var msg = 'P&D DESIGN 홈페이지 견적 계산기 결과로 상담 신청합니다.\n'
-          + '· 업종: ' + curType + '\n'
-          + '· 평수: ' + p + '평' + (curDemo ? ' (기존 매장 철거 포함)' : '') + '\n'
-          + '· 예상 범위: ' + low.toLocaleString() + ' ~ ' + high.toLocaleString() + '만 원\n'
-          + '· 희망 오픈일 / 현장 주소: \n'
-          + '· 성함: ';
-        estSms.href = 'sms:010-5012-2209?&body=' + encodeURIComponent(msg);
-      }
-    }
-    estType.addEventListener('click', function(e){
-      var b = e.target.closest('.est-pill'); if(!b) return;
-      Array.prototype.forEach.call(estType.children, function(x){ x.classList.remove('active'); });
-      b.classList.add('active');
-      curRate = parseInt(b.dataset.rate, 10); curType = b.dataset.name;
-      calcEst();
-    });
-    estDemo.addEventListener('click', function(e){
-      var b = e.target.closest('.est-pill'); if(!b) return;
-      Array.prototype.forEach.call(estDemo.children, function(x){ x.classList.remove('active'); });
-      b.classList.add('active');
-      curDemo = parseInt(b.dataset.demo, 10);
-      calcEst();
-    });
-    estPyung.addEventListener('input', calcEst);
-    calcEst();
   }
 
   /* ── smooth anchor (with fixed header offset) ─────────── */
