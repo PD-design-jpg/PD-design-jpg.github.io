@@ -133,7 +133,7 @@
     .topbar .nav a{font-size:9px}
   }
 
-  /* ── hero — 움직이는 백모형 (아침 → 노을 → 밤 · 24초 루프) ── */
+  /* ── hero — 움직이는 백모형 (PD 인트로 → 낮 → 노을 → 밤 · 24.8초 루프) ── */
   .hero{
     position:relative;isolation:isolate;overflow:hidden;
     height:100vh;height:100svh;min-height:560px;
@@ -217,8 +217,8 @@
 
   /* 좁은 화면·세로형 화면: PC와 같은 풀스크린 영상 Hero — 상단 로고, 하단 카피·버튼, 은은한 스크림 */
   @media (max-width:760px), (max-aspect-ratio: 1/1){
-    .hero{background-position:35% 45%}
-    .hero__video{object-position:35% 45%}
+    .hero{background-position:45% 50%}
+    .hero__video{object-position:45% 50%}
     .hero__scrim{
       background:
         linear-gradient(to bottom, rgba(12,10,9,.68) 0%, rgba(12,10,9,.54) 3%, rgba(12,10,9,.36) 7%, rgba(12,10,9,.15) 11%, rgba(12,10,9,0) 16%),
@@ -462,7 +462,7 @@
     .hero__media::after{display:none}
   }
   @media (prefers-reduced-motion:reduce) and (max-width:760px), (prefers-reduced-motion:reduce) and (max-aspect-ratio: 1/1){
-    .hero__media{background-position:35% 45%}
+    .hero__media{background-position:45% 50%}
   }
 </style>
 </head>
@@ -485,7 +485,7 @@
 
 <main id="top">
 
-  <!-- ① HERO — 움직이는 백모형 (아침 → 노을 → 밤 · 24초 루프) -->
+  <!-- ① HERO — 움직이는 백모형 (PD 인트로 → 낮 → 노을 → 밤 · 24.8초 루프) -->
   <section class="hero" id="hero" aria-label="P&amp;D DESIGN 첫 화면">
     <div class="hero__media" aria-hidden="true">
       <video class="hero__video" autoplay muted loop playsinline preload="auto"
