@@ -279,6 +279,7 @@
   .section.alt .sec-head{border-top-color:rgba(47,42,38,.16)}
   .sec-head h2{font-family:var(--serif-kr);font-size:clamp(28px,4.3vw,52px);line-height:1.12;font-weight:400;letter-spacing:-.005em;margin-top:12px;word-break:keep-all}
   .sec-head .lead{color:var(--muted);font-size:14px;max-width:50ch;line-height:1.85;word-break:keep-all}
+  .sec-head .lead .lead__hint{display:block;margin-top:8px;font-size:12px;letter-spacing:.01em;opacity:.72}
   @media(min-width:900px){
     .sec-head{grid-template-columns:minmax(0,1fr) minmax(0,.7fr);align-items:end;column-gap:56px}
     .sec-head .lead{padding-bottom:6px;justify-self:end}
@@ -611,7 +612,7 @@
           <p class="eyebrow">02 — Selected Works</p>
           <h2>포트폴리오</h2>
         </div>
-        <p class="lead">500 Bakery &amp; Cafe 대형 플래그십, 바·라운지, 왓더버거 공정별 시공, 해운대 민우헤어, 더락 본점 리모델링, 제주타운하우스, 오마카세, 금방·주얼리샵, 울산 발레학원, 펫샵, 오피스·사옥 리모델링, 컨테이너 하우스까지 — 업종별 대표 현장입니다. 스케치업 3D 설계 초안과 실제 완공 사진, 기초 공정(방수·타일), 수작업 아트월·특수 마감까지 함께 담았습니다. 카드를 누르면 사진을 크게 넘겨볼 수 있습니다.</p>
+        <p class="lead">한 가지 공정만 내세우지 않습니다.<br>모든 공정을 다 잘해야 비로소 전문가입니다.<span class="lead__hint">사진을 누르면 크게 볼 수 있습니다.</span></p>
       </div>
 
       <div class="grid" id="grid">
@@ -631,38 +632,38 @@
 
         <article class="card" data-project="p2" data-cat="commercial" tabindex="0" role="button" aria-label="상업공간 · 주얼리샵 &amp; 부티크 갤러리 열기">
           <div class="card-media">
-            <img src="img/gold-01.jpg" alt="우리동네금방 블랙 파사드 외관 — 골드 로고 사인" loading="lazy">
+            <img src="img/gold-01.jpg" alt="주얼리샵 블랙 파사드 외관 — 골드 로고 사인" loading="lazy">
             <span class="card-cat">상업공간</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
             <h3>상업공간 · 주얼리샵 &amp; 쇼룸</h3>
-            <p class="sub">금방 골드 쇼케이스 · 미니멀 쇼룸 라운지</p>
+            <p class="sub">골드 쇼케이스 · 미니멀 쇼룸 라운지</p>
             <p class="meta">블랙 파사드 · 대리석 쇼케이스 · 플루티드 글라스</p>
           </div>
         </article>
 
-        <article class="card" data-project="p3" data-cat="franchise" tabindex="0" role="button" aria-label="왓더버거 프랜차이즈 공정별 시공 갤러리 열기">
+        <article class="card" data-project="p3" data-cat="franchise" tabindex="0" role="button" aria-label="프랜차이즈 매장 공정별 시공 갤러리 열기">
           <div class="card-media">
-            <img src="img/wtb-03.jpg" alt="왓더버거 홀 전경 — 레드 체크타일과 픽업 창구" loading="lazy">
+            <img src="img/wtb-03.jpg" alt="버거 매장 홀 전경 — 레드 체크타일과 픽업 창구" loading="lazy">
             <span class="card-cat">프랜차이즈</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
-            <h3>왓더버거 · 프랜차이즈 공정별 시공</h3>
+            <h3>프랜차이즈 매장 · 공정별 시공</h3>
             <p class="sub">방수·타일 → 주방 설비 → 홀·키오스크 → 외관</p>
-            <p class="meta">백사점·화성봉담점 — 스텐 조리라인·후드 · 체크타일 마감</p>
+            <p class="meta">다점포 시공 — 스텐 조리라인·후드 · 체크타일 마감</p>
           </div>
         </article>
 
-        <article class="card" data-project="p4" data-cat="beauty" tabindex="0" role="button" aria-label="해운대 민우헤어 갤러리 열기">
+        <article class="card" data-project="p4" data-cat="beauty" tabindex="0" role="button" aria-label="헤어 살롱 갤러리 열기">
           <div class="card-media">
-            <img src="img/minwoo-02.jpg" alt="해운대 민우헤어 매장 전경 — 아트월과 시술 스테이션" loading="lazy">
+            <img src="img/minwoo-02.jpg" alt="헤어 살롱 매장 전경 — 아트월과 시술 스테이션" loading="lazy">
             <span class="card-cat">미용실</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
-            <h3>해운대 민우헤어 · 뷰티 살롱</h3>
+            <h3>헤어 살롱 · 뷰티 인테리어</h3>
             <p class="sub">미러 스테이션 · 스텐실 아트월</p>
             <p class="meta">다크 우드 미러 파티션 · 무빙 스팟 · 대리석 바닥</p>
           </div>
@@ -670,13 +671,13 @@
 
         <article class="card" data-project="p5" data-cat="residence" tabindex="0" role="button" aria-label="주거 인테리어 갤러리 열기">
           <div class="card-media">
-            <img src="img/jeju-01.jpg" alt="제주타운하우스 원목 주방과 아일랜드" loading="lazy">
+            <img src="img/jeju-01.jpg" alt="타운하우스 원목 주방과 아일랜드" loading="lazy">
             <span class="card-cat">주거 · 타운하우스</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
-            <h3>주거 인테리어 · 제주타운하우스 &amp; 우드 하우스</h3>
-            <p class="sub">제주 원목 주방 · 글라스 썬룸</p>
+            <h3>주거 인테리어 · 타운하우스 &amp; 우드 하우스</h3>
+            <p class="sub">원목 주방 · 글라스 썬룸</p>
             <p class="meta">원목 아일랜드 · 유리 중문 · 현무암 돌담 조경</p>
           </div>
         </article>
@@ -694,14 +695,14 @@
           </div>
         </article>
 
-        <article class="card" data-project="p7" data-cat="entertainment" tabindex="0" role="button" aria-label="더락 본점 리모델링 갤러리 열기">
+        <article class="card" data-project="p7" data-cat="entertainment" tabindex="0" role="button" aria-label="노래타운 리모델링 갤러리 열기">
           <div class="card-media">
-            <img src="img/rock-01.jpg" alt="더락 본점 리모델링 로비 — 스터코 거벽과 포토존" loading="lazy">
+            <img src="img/rock-01.jpg" alt="노래타운 리모델링 로비 — 스터코 거벽과 포토존" loading="lazy">
             <span class="card-cat">노래타운 · 리모델링</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
-            <h3>더락 본점 리모델링 · 엔터테인먼트</h3>
+            <h3>노래타운 리모델링 · 엔터테인먼트</h3>
             <p class="sub">스터코 거벽 포토존 · 카운터 바 · 네온 복도</p>
             <p class="meta">핑크 토로피컬 폴리카보네이트 · 그린·퍼플 조명 · 글라스 파티션</p>
           </div>
@@ -746,14 +747,14 @@
           </div>
         </article>
 
-        <article class="card span2" data-project="p13" data-cat="bakery" tabindex="0" role="button" aria-label="500 베이커리 &amp; 카페 갤러리 열기">
+        <article class="card span2" data-project="p13" data-cat="bakery" tabindex="0" role="button" aria-label="베이커리 카페 갤러리 열기">
           <div class="card-media">
-            <img src="img/bakery-01.jpg" alt="500 Bakery &amp; Cafe 야간 외관 — 500 간판과 조경" loading="lazy">
+            <img src="img/bakery-01.jpg" alt="베이커리 카페 야간 외관 — 간판과 조경" loading="lazy">
             <span class="card-cat">대형 플래그십</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
-            <h3>500 Bakery &amp; Cafe · 대형 플래그십</h3>
+            <h3>베이커리 카페 · 대형 플래그십</h3>
             <p class="sub">2층 규모 베이커리 · 중앙 계단 · 복층 라운지</p>
             <p class="meta">노출콘크리트 외관 · 베이커리 쇼케이스 매대 · 웨인스코팅 라운지 · 아치 화장실</p>
           </div>
@@ -774,13 +775,13 @@
 
         <article class="card" data-project="p10" data-cat="office" tabindex="0" role="button" aria-label="오피스 · 사옥 리모델링 갤러리 열기">
           <div class="card-media">
-            <img src="img/piwoom-01.jpg" alt="피움하우징·태종종합건설 우드 루버·메쉬 외관 리모델링" loading="lazy">
+            <img src="img/piwoom-01.jpg" alt="사옥 우드 루버·메쉬 외관 리모델링" loading="lazy">
             <span class="card-cat">오피스 · 사옥</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
             <h3>오피스 · 사옥 리모델링</h3>
-            <p class="sub">피움하우징·태종종합건설 외관 · 양산 본사 스튜디오</p>
+            <p class="sub">사옥 외관 · 본사 스튜디오</p>
             <p class="meta">우드 루버 · 메쉬 커튼월 외관 · 미팅룸 · 설계 데스크</p>
           </div>
         </article>
@@ -947,34 +948,34 @@
       ['img/bar-09.jpg','라운지 홀 · 부스 소파 (완공)'],
       ['img/bar-11.jpg','라이브 무대 · 아치 트러스 (완공)']
     ]},
-    p2:{title:'상업공간 · 주얼리샵 & 쇼룸', sub:'금방 골드 쇼케이스 · 미니멀 쇼룸 라운지', imgs:[
-      ['img/gold-01.jpg','우리동네금방 · 블랙 파사드'],
-      ['img/gold-02.jpg','금방 골드 쇼케이스 · 대리석 내부'],
+    p2:{title:'상업공간 · 주얼리샵 & 쇼룸', sub:'골드 쇼케이스 · 미니멀 쇼룸 라운지', imgs:[
+      ['img/gold-01.jpg','주얼리샵 · 블랙 파사드'],
+      ['img/gold-02.jpg','골드 쇼케이스 · 대리석 내부'],
       ['img/beauty-03.jpg','골드 타공 컬럼 · 주얼리샵'],
       ['img/cafe-01.jpg','플루티드 글라스 파티션 · 유럽미장'],
       ['img/cafe-03.jpg','무몰딩 히든도어 · 곡선 우드월'],
       ['img/wood-01.jpg','6구 펜던트 · 곡선 바'],
       ['img/wood-02.jpg','곡선 우드 파티션 · 라운지 소파'],
       ['img/show-02.jpg','스파이럴 계단 · 쇼룸 홀'],
-      ['img/studio-01.jpg','울산 발레학원 · 전면 거울·라인조명 연습실'],
-      ['img/studio-02.jpg','울산 발레학원 · 스틸 유리 파티션']
+      ['img/studio-01.jpg','학원 공사 · 전면 거울·라인조명 연습실'],
+      ['img/studio-02.jpg','학원 공사 · 스틸 유리 파티션']
     ]},
-    p3:{title:'왓더버거 · 프랜차이즈 공정별 시공', sub:'방수·타일 → 주방 설비 → 홀·키오스크 → 외관', imgs:[
+    p3:{title:'프랜차이즈 매장 · 공정별 시공', sub:'방수·타일 → 주방 설비 → 홀·키오스크 → 외관', imgs:[
       ['img/fm-01.jpg','01 기초 · 바닥 방수 도포'],
       ['img/wtb-01.jpg','02 주방 스텐 조리라인 · 후드'],
       ['img/wtb-02.jpg','03 픽업존 · 키오스크'],
       ['img/wtb-03.jpg','04 바 · 홀 전경'],
-      ['img/wtb-04.jpg','05 백사점 외관'],
-      ['img/wtb-05.jpg','06 화성봉담점 외관']
+      ['img/wtb-04.jpg','05 가맹점 외관'],
+      ['img/wtb-05.jpg','06 가맹점 외관']
     ]},
-    p4:{title:'해운대 민우헤어 · 뷰티 살롱', sub:'미러 스테이션 · 스텐실 아트월', imgs:[
+    p4:{title:'헤어 살롱 · 뷰티 인테리어', sub:'미러 스테이션 · 스텐실 아트월', imgs:[
       ['img/minwoo-01.jpg','미러 스테이션 · 다크 우드 파티션'],
       ['img/minwoo-02.jpg','아트월 · 시술 스테이션 전경'],
       ['img/minwoo-03.jpg','리셉션 카운터 · 쇼윈도'],
       ['img/minwoo-04.jpg','미러 컴럼 · 무빙 스팟']
     ]},
-    p5:{title:'주거 인테리어 · 제주타운하우스 & 우드 하우스', sub:'제주 원목 주방 · 글라스 썬룸 · 현무암 조경', imgs:[
-      ['img/jeju-01.jpg','제주타운하우스 · 원목 주방·아일랜드'],
+    p5:{title:'주거 인테리어 · 타운하우스 & 우드 하우스', sub:'원목 주방 · 글라스 썬룸 · 현무암 조경', imgs:[
+      ['img/jeju-01.jpg','타운하우스 · 원목 주방·아일랜드'],
       ['img/jeju-02.jpg','주방·다용도실 유리 중문'],
       ['img/jeju-03.jpg','글라스 썬룸 · 외관'],
       ['img/jeju-04.jpg','현무암 돌담 · 조경'],
@@ -987,10 +988,10 @@
       ['img/dining-03.jpg','격자 루버 가벽 · 우드 벤치'],
       ['img/dining-01.jpg','아치 몰딩 우드 카페']
     ]},
-    p7:{title:'더락 본점 리모델링 · 엔터테인먼트', sub:'스터코 거벽 포토존 · 카운터 바 · 네온 복도', imgs:[
+    p7:{title:'노래타운 리모델링 · 엔터테인먼트', sub:'스터코 거벽 포토존 · 카운터 바 · 네온 복도', imgs:[
       ['img/rock-01.jpg','로비 포토존 · 스터코 거벽'],
       ['img/rock-02.jpg','로비 전경 · 카운터와 벤치'],
-      ['img/rock-03.jpg','더락 노래타운 카운터 · 바'],
+      ['img/rock-03.jpg','노래타운 카운터 · 바'],
       ['img/rock-06.jpg','핑크 토로피컬 폴리카보네이트'],
       ['img/rock-04.jpg','퍼플 네온 복도'],
       ['img/rock-05.jpg','그린·퍼플 글라스 복도']
@@ -999,7 +1000,7 @@
       ['img/draft-06.jpg','유리 커튼월 근경 · 결구 확인'],
       ['img/draft-07.jpg','바·라운지 무대 LED · 조명 트러스 3D'],
       ['img/draft-08.jpg','바 홀 좌석 · 카운터 배치 3D'],
-      ['img/draft-09.jpg','VISION 스터디카페 · 루버 파사드 3D']
+      ['img/draft-09.jpg','스터디카페 · 루버 파사드 3D']
     ]},
     p9:{title:'FM 기초공정 · 방수 · 타일', sub:'고마스 방수 · 경량 철골 · 타일', imgs:[
       ['img/fm-01.jpg','고마스 방수 · 바닥 도포'],
@@ -1011,14 +1012,14 @@
       ['img/container-01.jpg','정면 · 우드 데크'],
       ['img/container-02.jpg','우드 루버 · 풀 폴딩도어']
     ]},
-    p10:{title:'오피스 · 사옥 리모델링', sub:'피움하우징·태종종합건설 외관 · 양산 본사 스튜디오', imgs:[
-      ['img/piwoom-01.jpg','피움하우징 · 우드 루버·메쉬 외관'],
+    p10:{title:'오피스 · 사옥 리모델링', sub:'사옥 외관 · 본사 스튜디오', imgs:[
+      ['img/piwoom-01.jpg','사옥 외관 · 우드 루버·메쉬'],
       ['img/office-01.jpg','미팅룸 — 상담 · 도면 리뷰'],
       ['img/office-02.jpg','설계 스튜디오 · 작업 데스크'],
       ['img/office-03.jpg','출입구 간판']
     ]},
-    p13:{title:'500 Bakery & Cafe · 대형 플래그십', sub:'2층 베이커리 · 중앙 계단 · 복층 라운지', imgs:[
-      ['img/bakery-01.jpg','야간 외관 · 500 간판과 조경'],
+    p13:{title:'베이커리 카페 · 대형 플래그십', sub:'2층 베이커리 · 중앙 계단 · 복층 라운지', imgs:[
+      ['img/bakery-01.jpg','야간 외관 · 간판과 조경'],
       ['img/bakery-02.jpg','ORDER 카운터'],
       ['img/bakery-03.jpg','중앙 계단 · 베이커리 쇼케이스 매대'],
       ['img/bakery-04.jpg','웨인스코팅 · 라운지'],
