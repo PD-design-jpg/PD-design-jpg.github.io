@@ -10,10 +10,21 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="P∧D DESIGN · 피엔디 디자인">
 <meta property="og:description" content="경남 양산 · 부산 · 김해 · 울산 상업공간·프랜차이즈 인테리어 설계·시공. 14개 카테고리 실물 시공 포트폴리오.">
-<meta property="og:url" content="https://pd-design-jpg.github.io/">
+<meta property="og:url" content="https://pnd-design.kr/">
 <meta property="og:site_name" content="P∧D DESIGN">
 <meta property="og:locale" content="ko_KR">
-<link rel="canonical" href="https://pd-design-jpg.github.io/">
+<meta property="og:image" content="https://pnd-design.kr/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="P∧D DESIGN 시공 사례 — 아치 진열장과 앰버·블루 간접등의 바 라운지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="P∧D DESIGN · 피엔디 디자인">
+<meta name="twitter:description" content="경남 양산 · 부산 · 김해 · 울산 상업공간·프랜차이즈 인테리어 설계·시공. 14개 카테고리 실물 시공 포트폴리오.">
+<meta name="twitter:image" content="https://pnd-design.kr/img/og-cover.jpg">
+<link rel="canonical" href="https://pnd-design.kr/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"P∧D DESIGN","alternateName":"피엔디 디자인","url":"https://pnd-design.kr/","logo":"https://pnd-design.kr/img/pnd-logo-charcoal-20261231pad.png","image":"https://pnd-design.kr/img/og-cover.jpg","description":"경남 양산 · 부산 · 김해 · 울산 상업공간·프랜차이즈 인테리어 설계·시공. 3D 시안과 완공이 1:1로 맞는 시공.","telephone":"+82-10-5012-2209","email":"younn89688@gmail.com","address":{"@type":"PostalAddress","streetAddress":"백호2길 24-8, 1층","addressLocality":"물금읍, 양산시","addressRegion":"경상남도","addressCountry":"KR"},"sameAs":["https://blog.naver.com/younn889688"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232F2A26'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23A6835D' text-anchor='middle'%3EP%E2%88%A7D%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -109,15 +120,28 @@
   .topbar .nav a{color:rgba(47,42,38,.82);text-shadow:none;white-space:nowrap}
   .topbar .nav a:hover{color:var(--char)}
   @media(max-width:760px){
-    .topbar{padding-left:22px;padding-right:22px}
+    .topbar{padding:6px 12px;padding:calc(6px + env(safe-area-inset-top)) 12px 6px}
     .topbar .brand__logo{height:32px}
-    .topbar .nav{gap:14px}
-    .topbar .nav a{font-size:10px;letter-spacing:.06em}
+    .topbar .nav{gap:2px}
+    .topbar .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-size:12px;letter-spacing:.08em}
+    .topbar .nav a::after{left:13px;right:13px;bottom:11px}
   }
   @media(max-width:360px){
     .topbar .brand__logo{height:28px}
-    .topbar .nav{gap:10px}
-    .topbar .nav a{font-size:9px}
+    .topbar .nav{gap:0}
+    .topbar .nav a{padding:0 9px;font-size:11px}
+    .topbar .nav a::after{left:9px;right:9px}
+  }
+  /* 접힌 화면 761~900px(폴드 등 터치 기기)도 손가락으로 누를 수 있는 높이 */
+  @media(min-width:761px) and (max-width:900px){
+    .topbar{padding:calc(6px + env(safe-area-inset-top)) var(--hero-pad-x) 5px}
+    .topbar .brand__logo{height:34px}
+    .topbar .nav{gap:4px;margin-right:-10px}
+    .topbar .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-size:12px}
+    .topbar .nav a::after{left:10px;right:10px;bottom:11px}
+    .hero__top .nav{gap:6px;margin-right:-10px}
+    .hero__top .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-size:12.5px}
+    .hero__top .nav a::after{left:10px;right:10px;bottom:11px}
   }
 
   /* ── hero — 움직이는 백모형 (PD 인트로 → 낮 → 노을 → 밤 · 24.8초 루프) ── */
@@ -272,22 +296,24 @@
 
   /* ── strengths ─────────────────────────────────────────── */
   .strength-grid{display:grid;border-top:1px solid var(--line)}
-  .strength{padding:24px 0 26px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:16px 18px;align-items:start}
-  .strength .idx{font-size:9px;letter-spacing:.24em;color:var(--goldink);padding-top:8px}
-  .strength .num{font-family:var(--serif);font-size:clamp(38px,6.6vw,58px);line-height:.9;letter-spacing:-.02em;grid-column:1;grid-row:2}
+  .strength{padding:24px 0 26px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start}
+  .strength .idx{font-size:9px;letter-spacing:.24em;color:var(--goldink);line-height:1}
+  .strength .num{font-family:var(--serif);font-size:clamp(40px,10.5vw,52px);line-height:.9;letter-spacing:-.02em;margin-top:16px;white-space:nowrap}
   .strength .num sup{font-size:.24em;letter-spacing:.06em;vertical-align:super;color:var(--goldink);margin-left:.06em}
-  .strength h3{grid-column:2;grid-row:2;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.45}
-  .strength p{grid-column:2;grid-row:3;color:var(--muted);font-size:12.5px;line-height:1.75;margin-top:-8px}
+  .strength h3{margin-top:18px;font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.45;word-break:keep-all}
+  .strength p{margin-top:7px;color:var(--muted);font-size:12.5px;line-height:1.75;word-break:keep-all}
   @media(min-width:720px){
     .strength-grid{grid-template-columns:repeat(2,1fr)}
     .strength{padding:30px 26px 34px;border-left:1px solid var(--line)}
     .strength:nth-child(odd){border-left:0;padding-left:0}
+    .strength .num{font-size:clamp(44px,6.6vw,58px)}
   }
   @media(min-width:1120px){
     .strength-grid{grid-template-columns:repeat(4,1fr)}
     .strength{padding:34px 26px 30px}
     .strength:nth-child(odd){border-left:1px solid var(--line);padding-left:26px}
     .strength:first-child{border-left:0;padding-left:0}
+    .strength .num{font-size:clamp(38px,3.7vw,52px)}
   }
 
   /* ── works ─────────────────────────────────────────────── */
@@ -319,11 +345,9 @@
   .card:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
   @media(min-width:660px){
     .card.span2{grid-column:span 2;display:flex;flex-direction:column}
-    .card.span2 .card-media{aspect-ratio:16/9}
+    .card.span2 .card-media{aspect-ratio:16/9;flex:1 1 auto;min-height:0}
     .card.span2 .card-body{margin-top:auto}
-  }
-  @media(min-width:1040px){
-    .card.span2 .card-media{aspect-ratio:auto;flex:1 1 auto;min-height:0}
+    /* 3열에서는 같은 줄 1칸 카드 높이에 맞춰 미디어가 늘어나되, 기준 높이는 16:9로 고정(로딩 전후 레이아웃 동일) */
   }
 
   /* ── process ───────────────────────────────────────────── */
@@ -339,8 +363,7 @@
   }
 
   /* ── before/after compare slider ───────────────────────── */
-  .ba-wrap{position:relative;border-radius:2px;overflow:hidden;background:var(--stone);aspect-ratio:16/10;max-height:600px;user-select:none;-webkit-user-select:none;touch-action:pan-y;border:1px solid var(--line)}
-  @media(max-width:600px){.ba-wrap{aspect-ratio:4/3}}
+  .ba-wrap{position:relative;border-radius:2px;overflow:hidden;background:var(--stone);aspect-ratio:16/10;width:100%;user-select:none;-webkit-user-select:none;touch-action:pan-y;border:1px solid var(--line)}
   .ba-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
   .ba-before{position:absolute;inset:0;overflow:hidden;width:50%}
   .ba-before img{position:absolute;top:0;left:0;width:100%;height:100%;max-width:none;object-fit:cover;pointer-events:none}
@@ -390,6 +413,11 @@
   .info-row dd{margin:0;color:rgba(246,242,234,.88)}
   .info-row dd a{border-bottom:1px solid rgba(246,242,234,.22);padding-bottom:1px}
   .info-row dd a:hover{border-color:var(--gold)}
+  @media(max-width:520px){
+    .contact .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .contact .actions .btn{width:100%;padding:14px 8px;font-size:12.5px;gap:7px;white-space:nowrap}
+    .contact .actions .btn:first-child,.contact .actions .btn:nth-child(4){grid-column:1/-1}
+  }
   .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:28px 0 calc(10px + env(safe-area-inset-bottom));font-size:9.5px;letter-spacing:.18em;color:rgba(246,242,234,.36);text-transform:uppercase}
   .foot__logo{display:block;height:clamp(30px,3.4vw,40px);width:auto;max-width:none;opacity:.92}
 
@@ -556,16 +584,16 @@
     <div class="container">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">01.5 — 3D to Reality · 1:1</p>
+          <p class="eyebrow">02 — 3D to Reality · 1:1</p>
           <h2>시안 그대로,<br>1:1 완공</h2>
         </div>
-        <p class="lead">가운데 선을 좌우로 밀어 보세요. 스케치업으로 먼저 세운 3D 시안과 실제 완공 사진을 같은 구도로 겹쳤습니다. 아치형 프레임부터 조명 트러스·스팟 배치, 바 카운터와 스툴 라인까지 — 시안과 실물이 1:1로 맞아떨어집니다.</p>
+        <p class="lead">가운데 선을 좌우로 밀어 보세요. 스케치업으로 먼저 세운 3D 시안과 실제 완공 사진을 같은 구도로 겹쳤습니다. 아치형 프레임부터 조명 트러스·스팟 배치, 무대 아트월까지 — 시안과 실물이 1:1로 맞아떨어집니다.</p>
       </div>
 
       <div class="ba-wrap reveal" id="baWrap" role="slider" aria-label="3D 시안과 실제 완공 비교 슬라이더" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-        <img class="ba-img" src="img/bar-08.jpg" alt="실제 완공 — 아치형 백바 선반과 바 카운터, 블루 스툴 라인이 그대로 선 완공 현장">
+        <img class="ba-img" src="img/compare-after.jpg" alt="실제 완공 — 아치형 조명 트러스와 스팟, 시퀸 무대 아트월이 그대로 선 라이브 무대" width="1600" height="1000">
         <div class="ba-before" id="baBefore">
-          <img src="img/compare-before.jpg" alt="스케치업 3D 시안 — 같은 자리의 아치형 선반과 바 카운터, 스툴 배치" id="baBeforeImg">
+          <img src="img/compare-before.jpg" alt="스케치업 3D 시안 — 같은 자리의 아치 프레임과 조명 트러스, 스팟 배치" id="baBeforeImg" width="1600" height="1000">
         </div>
         <span class="ba-tag left">Before · 스케치업 3D 시안</span>
         <span class="ba-tag right">After · 실제 완공</span>
@@ -585,7 +613,7 @@
     <div class="container">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">02 — Selected Works</p>
+          <p class="eyebrow">03 — Selected Works</p>
           <h2>포트폴리오</h2>
         </div>
         <p class="lead">한 가지 공정만 내세우지 않습니다.<br>모든 공정을 다 잘해야 비로소 전문가입니다.<span class="lead__hint">사진을 누르면 크게 볼 수 있습니다.</span></p>
@@ -595,7 +623,7 @@
 
         <article class="card span2" data-project="p1" data-cat="bar" tabindex="0" role="button" aria-label="바 &amp; 라운지 갤러리 열기">
           <div class="card-media">
-            <img src="img/bar-01.jpg" alt="아치 진열장과 타공 스틸 바 — 앰버·블루 조명의 바 라운지" loading="lazy">
+            <img src="img/bar-01.jpg" alt="아치 진열장과 타공 스틸 바 — 앰버·블루 조명의 바 라운지" width="1280" height="960" loading="lazy" decoding="async">
             <span class="card-cat">바 · 라운지</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -608,7 +636,7 @@
 
         <article class="card" data-project="p3" data-cat="franchise" tabindex="0" role="button" aria-label="프랜차이즈 · 공정별 시공 갤러리 열기">
           <div class="card-media">
-            <img src="img/wtb-03.jpg" alt="버거 매장 홀 전경 — 레드 체크타일과 픽업 창구" loading="lazy">
+            <img src="img/wtb-03.jpg" alt="버거 매장 홀 전경 — 레드 체크타일과 픽업 창구" width="1200" height="1600" loading="lazy" decoding="async">
             <span class="card-cat">프랜차이즈</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -621,7 +649,7 @@
 
         <article class="card" data-project="p2" data-cat="commercial" tabindex="0" role="button" aria-label="상업공간 · 주얼리샵 &amp; 부티크 갤러리 열기">
           <div class="card-media">
-            <img src="img/beauty-03.jpg" alt="주얼리샵 매장 내부 — 골드 조명 쇼케이스" loading="lazy">
+            <img src="img/beauty-03.jpg" alt="주얼리샵 매장 내부 — 골드 조명 쇼케이스" width="1210" height="1613" loading="lazy" decoding="async">
             <span class="card-cat">상업공간</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -634,7 +662,7 @@
 
         <article class="card" data-project="p4" data-cat="beauty" tabindex="0" role="button" aria-label="헤어 살롱 갤러리 열기">
           <div class="card-media">
-            <img src="img/minwoo-02.jpg" alt="헤어 살롱 매장 전경 — 아트월과 시술 스테이션" loading="lazy">
+            <img src="img/minwoo-02.jpg" alt="헤어 살롱 매장 전경 — 아트월과 시술 스테이션" width="480" height="640" loading="lazy" decoding="async">
             <span class="card-cat">미용실</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -647,7 +675,7 @@
 
         <article class="card" data-project="p5" data-cat="residence" tabindex="0" role="button" aria-label="주거 인테리어 갤러리 열기">
           <div class="card-media">
-            <img src="img/jeju-04-clean.jpg" alt="타운하우스 외관 — 현무암 돌담과 푸른 하늘" loading="lazy">
+            <img src="img/jeju-04-clean.jpg" alt="타운하우스 외관 — 현무암 돌담과 푸른 하늘" width="1600" height="1323" loading="lazy" decoding="async">
             <span class="card-cat">주거 · 타운하우스</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -660,7 +688,7 @@
 
         <article class="card" data-project="p6" data-cat="dining" tabindex="0" role="button" aria-label="다이닝 · 오마카세 갤러리 열기">
           <div class="card-media">
-            <img src="img/dining-02.jpg" alt="오마카세 원목 천장과 라탄 펜던트, 간접조명 선반" loading="lazy">
+            <img src="img/dining-02.jpg" alt="오마카세 원목 천장과 라탄 펜던트, 간접조명 선반" width="1556" height="1600" loading="lazy" decoding="async">
             <span class="card-cat">다이닝 · 오마카세</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -673,33 +701,20 @@
 
         <article class="card" data-project="p7" data-cat="entertainment" tabindex="0" role="button" aria-label="라운지·주점 리모델링 갤러리 열기">
           <div class="card-media">
-            <img src="img/lounge-corridor-vintage.jpg" alt="라운지·주점 복도 — 텍스처 월과 LED 도어 프레임" loading="lazy">
+            <img src="img/lounge-corridor-vintage.jpg" alt="라운지·주점 복도 — 텍스처 월과 LED 도어 프레임" width="959" height="1088" loading="lazy" decoding="async">
             <span class="card-cat">라운지 · 주점</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
             <h3>라운지·주점 리모델링 · 엔터테인먼트</h3>
-            <p class="sub">스터코 거벽 포토존 · 카운터 바 · 네온 복도</p>
-            <p class="meta">핑크 토로피컬 폴리카보네이트 · 그린·퍼플 조명 · 글라스 파티션</p>
+            <p class="sub">스터코 가벽 포토존 · 카운터 바 · 네온 복도</p>
+            <p class="meta">핑크 트로피컬 폴리카보네이트 · 그린·퍼플 조명 · 글라스 파티션</p>
           </div>
         </article>
 
-        <article class="card span2" data-project="p8" data-cat="draft" tabindex="0" role="button" aria-label="3D 설계 · 스케치업 초안 갤러리 열기">
+        <article class="card" data-project="p11" data-cat="art" tabindex="0" role="button" aria-label="아트월 · 수작업 특수 마감 갤러리 열기">
           <div class="card-media">
-            <img src="img/draft-xray-01.jpg" alt="다층 구조 엑스레이 컷어웨이 — 스케치업 3D 모델" loading="lazy">
-            <span class="card-cat">3D 설계</span>
-            <span class="card-view">View <i></i></span>
-          </div>
-          <div class="card-body">
-            <h3>3D 설계 · 스케치업 초안</h3>
-            <p class="sub">실측 도면 → 스케치업 모델링 → 입체 검토</p>
-            <p class="meta">루버 파사드 · 유리 커튼월 · 입체 구조 검토</p>
-          </div>
-        </article>
-
-        <article class="card span2" data-project="p11" data-cat="art" tabindex="0" role="button" aria-label="아트월 · 수작업 특수 마감 갤러리 열기">
-          <div class="card-media">
-            <img src="img/art-02.jpg" alt="레이저 타공 파티션과 블루 간접조명의 바" loading="lazy">
+            <img src="img/art-02.jpg" alt="레이저 타공 파티션과 블루 간접조명의 바" width="1200" height="1600" loading="lazy" decoding="async">
             <span class="card-cat">아트월 · 특수 마감</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -710,9 +725,22 @@
           </div>
         </article>
 
-        <article class="card span2" data-project="p12" data-cat="pet" tabindex="0" role="button" aria-label="펫샵 · 반려동물 부티크 갤러리 열기">
+        <article class="card span2" data-project="p8" data-cat="draft" tabindex="0" role="button" aria-label="3D 설계 · 스케치업 초안 갤러리 열기">
           <div class="card-media">
-            <img src="img/boutique-01.jpg" alt="반려견 부티크 원목 아치 출입구와 블록 아트월" loading="lazy">
+            <img src="img/draft-xray-01.jpg" alt="다층 구조 엑스레이 컷어웨이 — 스케치업 3D 모델" width="2048" height="1845" loading="lazy" decoding="async">
+            <span class="card-cat">3D 설계</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>3D 설계 · 스케치업 초안</h3>
+            <p class="sub">실측 도면 → 스케치업 모델링 → 입체 검토</p>
+            <p class="meta">루버 파사드 · 유리 커튼월 · 입체 구조 검토</p>
+          </div>
+        </article>
+
+        <article class="card" data-project="p12" data-cat="pet" tabindex="0" role="button" aria-label="펫샵 · 반려동물 부티크 갤러리 열기">
+          <div class="card-media">
+            <img src="img/boutique-01.jpg" alt="반려견 부티크 원목 아치 출입구와 블록 아트월" width="1200" height="1600" loading="lazy" decoding="async">
             <span class="card-cat">펫샵 · 부티크</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -723,35 +751,9 @@
           </div>
         </article>
 
-        <article class="card span2" data-project="p13" data-cat="bakery" tabindex="0" role="button" aria-label="베이커리 카페 갤러리 열기">
+        <article class="card span2" data-project="p10" data-cat="office" tabindex="0" role="button" aria-label="오피스 · 사옥 리모델링 갤러리 열기">
           <div class="card-media">
-            <img src="img/bakery-01.jpg" alt="베이커리 카페 야간 외관 — 간판과 조경" loading="lazy">
-            <span class="card-cat">대형 플래그십</span>
-            <span class="card-view">View <i></i></span>
-          </div>
-          <div class="card-body">
-            <h3>베이커리 카페 · 대형 플래그십</h3>
-            <p class="sub">2층 규모 베이커리 · 중앙 계단 · 복층 라운지</p>
-            <p class="meta">노출콘크리트 외관 · 베이커리 쇼케이스 매대 · 웨인스코팅 라운지 · 아치 화장실</p>
-          </div>
-        </article>
-
-        <article class="card" data-project="p9" data-cat="fm" tabindex="0" role="button" aria-label="기초공정 갤러리 열기">
-          <div class="card-media">
-            <img src="img/fm-01.jpg" alt="고마스 방수 도포가 끝난 상가 바닥" loading="lazy">
-            <span class="card-cat">기초공정</span>
-            <span class="card-view">View <i></i></span>
-          </div>
-          <div class="card-body">
-            <h3>FM 기초공정 · 방수 · 타일</h3>
-            <p class="sub">고마스 방수 · 경량 철골 · 타일</p>
-            <p class="meta">바닥·벽체 방수 · 철골 파티션 · 타일 마감</p>
-          </div>
-        </article>
-
-        <article class="card" data-project="p10" data-cat="office" tabindex="0" role="button" aria-label="오피스 · 사옥 리모델링 갤러리 열기">
-          <div class="card-media">
-            <img src="img/piwoom-01.jpg" alt="사옥 우드 루버·메쉬 외관 리모델링" loading="lazy">
+            <img src="img/piwoom-01.jpg" alt="사옥 우드 루버·메쉬 외관 리모델링" width="1440" height="1080" loading="lazy" decoding="async">
             <span class="card-cat">오피스 · 사옥</span>
             <span class="card-view">View <i></i></span>
           </div>
@@ -762,19 +764,44 @@
           </div>
         </article>
 
-        <article class="card" data-project="p14" data-cat="modular" tabindex="0" role="button" aria-label="컨테이너 하우스 · 모듈러 건축 갤러리 열기">
+        <article class="card" data-project="p9" data-cat="fm" tabindex="0" role="button" aria-label="기초공정 갤러리 열기">
           <div class="card-media">
-            <img src="img/container-01.jpg" alt="컨테이너 하우스 정면 — 블랙 컨테이너와 우드 루버, 우드 데크" loading="lazy">
+            <img src="img/fm-01.jpg" alt="고마스 방수 도포가 끝난 상가 바닥" width="1200" height="1600" loading="lazy" decoding="async">
+            <span class="card-cat">기초공정</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>FM 기초공정 · 방수 · 타일</h3>
+            <p class="sub">고마스 방수 · 경량 철골 · 타일</p>
+            <p class="meta">바닥·벽체 방수 · 철골 파티션 · 타일 마감</p>
+          </div>
+        </article>
+
+        <article class="card span2" data-project="p14" data-cat="modular" tabindex="0" role="button" aria-label="컨테이너 하우스 · 모듈러 건축 갤러리 열기">
+          <div class="card-media">
+            <img src="img/container-01.jpg" alt="컨테이너 하우스 정면 — 블랙 컨테이너와 우드 루버, 우드 데크" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-cat">모듈러</span>
             <span class="card-view">View <i></i></span>
           </div>
           <div class="card-body">
             <h3>컨테이너 하우스 · 모듈러 건축</h3>
             <p class="sub">블랙 컨테이너 · 우드 루버 · 풀 폴딩도어</p>
-            <p class="meta">노출 컨테이너 골조 · 우드 루버 · 우드 데크 · ▲ 글라스</p>
+            <p class="meta">노출 컨테이너 골조 · 우드 루버 · 우드 데크 · 대형 글라스 창</p>
           </div>
         </article>
 
+        <article class="card" data-project="p13" data-cat="bakery" tabindex="0" role="button" aria-label="베이커리 카페 갤러리 열기">
+          <div class="card-media">
+            <img src="img/bakery-01.jpg" alt="베이커리 카페 야간 외관 — 간판과 조경" width="900" height="1600" loading="lazy" decoding="async">
+            <span class="card-cat">대형 플래그십</span>
+            <span class="card-view">View <i></i></span>
+          </div>
+          <div class="card-body">
+            <h3>베이커리 카페 · 대형 플래그십</h3>
+            <p class="sub">2층 규모 베이커리 · 중앙 계단 · 복층 라운지</p>
+            <p class="meta">노출콘크리트 외관 · 베이커리 쇼케이스 매대 · 웨인스코팅 라운지 · 아치 화장실</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -784,7 +811,7 @@
     <div class="container">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">02.5 — Signature Finishes</p>
+          <p class="eyebrow">04 — Signature Finishes</p>
           <h2>맞춤 구현 가능한<br>시그니처 마감 기법</h2>
         </div>
         <p class="lead">같은 도면도 마감에서 격이 갈립니다. 피엔디 디자인이 현장에서 직접 익혀 온 손작업 기법을, 브랜드에 맞춰 설계·시공합니다.</p>
@@ -811,7 +838,7 @@
           <span class="sig-no">03</span>
           <h3>입체 스터코 &amp; 수작업 아트월</h3>
           <p class="sig-sub">Sculpted Stucco &amp; Handmade Art Wall</p>
-          <p class="sig-body">반달 오브제와 플라워를 손으로 직접 빚어 올리는 입체 스터코, 아치형 스텐실과 특수 도장으로 완성하는 아트월입니다. 같은 문양이 하나도 없는 수작업이라, 브랜드만의 백월이 됩니다.</p>
+          <p class="sig-body">반달 오브제와 플라워를 손으로 직접 빚어 올리는 입체 스터코, 아치형 스텐실과 특수 도장으로 완성하는 아트월입니다. 같은 문양이 하나도 없는 수작업이라, 브랜드만의 배경 아트월이 됩니다.</p>
           <p class="sig-tags"><span>입체 스터코</span><span>스텐실·특수 도장</span><span>원목 각재 블록</span></p>
         </article>
       </div>
@@ -824,7 +851,7 @@
     <div class="container">
       <div class="sec-head reveal">
         <div>
-          <p class="eyebrow">03 — How We Work</p>
+          <p class="eyebrow">05 — How We Work</p>
           <h2>시공 프로세스</h2>
         </div>
         <p class="lead">기획부터 준공·A/S까지 한 팀이 책임지고 진행합니다. 공정별 일정과 비용을 투명하게 공유하고, 작은 하자까지 끝까지 관리합니다.</p>
@@ -841,7 +868,7 @@
   <!-- ⑤ CONTACT -->
   <section class="contact" id="contact">
     <div class="container">
-      <p class="eyebrow">04 — Contact</p>
+      <p class="eyebrow">06 — Contact</p>
       <h2>Let's build<br>your brand.</h2>
       <p class="kor">브랜드의 정체성을 공간으로 표현합니다. 프랜차이즈 신규 매장과 리뉴얼 디자인 협업을 제안합니다.</p>
 
@@ -876,7 +903,7 @@
 
       <div class="foot">
         <img class="foot__logo" src="img/pnd-logo-white-20261231pad.png?v=20261231pad" alt="P∧D DESIGN 피엔디 디자인" width="2961" height="491" loading="lazy">
-        <span>© 2026 P∧D DESIGN</span>
+        <span>© 2027 P∧D DESIGN</span>
       </div>
     </div>
   </section>
@@ -963,12 +990,12 @@
       ['img/dining-03.jpg','격자 루버 가벽 · 우드 벤치'],
       ['img/dining-01.jpg','아치 몰딩 우드 카페']
     ]},
-    p7:{title:'라운지·주점 리모델링 · 엔터테인먼트', sub:'스터코 거벽 포토존 · 카운터 바 · 네온 복도', imgs:[
+    p7:{title:'라운지·주점 리모델링 · 엔터테인먼트', sub:'스터코 가벽 포토존 · 카운터 바 · 네온 복도', imgs:[
       ['img/lounge-corridor-vintage.jpg','복도 · 빈티지 마이크로시멘트 바닥'],
-      ['img/rock-01-clean.jpg','로비 포토존 · 스터코 거벽'],
+      ['img/rock-01-clean.jpg','로비 포토존 · 스터코 가벽'],
       ['img/rock-02.jpg','로비 전경 · 카운터와 벤치'],
       ['img/rock-03-clean.jpg','카운터 바 · 병 진열'],
-      ['img/rock-06.jpg','핑크 토로피컬 폴리카보네이트'],
+      ['img/rock-06.jpg','핑크 트로피컬 폴리카보네이트'],
       ['img/rock-04-clean.jpg','퍼플 네온 복도'],
       ['img/rock-05-clean.jpg','그린·퍼플 글라스 복도']
     ]},
@@ -1100,18 +1127,64 @@
       lbThumbs.appendChild(b);
     });
     lastFocus = document.activeElement;
+    lbScrollY = window.scrollY || document.documentElement.scrollTop || 0;
     lb.classList.add('open');
     lb.setAttribute('aria-hidden','false');
     document.body.classList.add('lock');
     render();
+    lbPush();
     document.getElementById('lbClose').focus({preventScroll:true});
   }
-  function closeLb(){
+  function closeLb(fromHistory){
+    if(!lb.classList.contains('open')) return;
     lb.classList.remove('open');
     lb.setAttribute('aria-hidden','true');
     document.body.classList.remove('lock');
+    if(fromHistory !== true) lbUnwind();
+    restoreScroll(lbScrollY);
     if(lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
   }
+
+  /* ── lightbox history: 브라우저·폰 뒤로가기 = 라이트박스만 닫기 ── */
+  var lbScrollY = 0;
+  var lbHist = { unwinding:false, pending:false };
+  function lbIsOpen(){ return lb.classList.contains('open'); }
+  function lbOnTop(){ try{ return !!(history.state && history.state.pdLightbox); }catch(e){ return false; } }
+  function lbPush(){
+    if(lbHist.unwinding){ lbHist.pending = true; return; }
+    if(lbOnTop()) return;
+    try{ history.pushState({pdLightbox:true}, ''); }catch(e){}
+  }
+  function lbFinish(){
+    if(!lbHist.unwinding) return;
+    lbHist.unwinding = false;
+    var reopen = lbHist.pending; lbHist.pending = false;
+    /* 되돌리는 중에 다시 열었으면 새 항목을 다시 쌓는다 */
+    if(reopen && lbIsOpen() && !lbOnTop()){
+      try{ history.pushState({pdLightbox:true}, ''); }catch(e){}
+    }
+  }
+  function lbUnwind(){
+    if(!lbOnTop()) return;
+    lbHist.unwinding = true;
+    try{ history.back(); }catch(e){ lbHist.unwinding = false; return; }
+    setTimeout(lbFinish, 800);
+  }
+  function restoreScroll(y){
+    if(!y) return;
+    var cur = window.scrollY || document.documentElement.scrollTop || 0;
+    if(Math.abs(cur - y) <= 1) return;
+    var se = document.documentElement, prev = se.style.scrollBehavior;
+    se.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    se.style.scrollBehavior = prev;
+  }
+  window.addEventListener('popstate', function(){
+    if(lbHist.unwinding){ lbFinish(); return; }
+    if(lbOnTop()) return;
+    if(lbIsOpen()) closeLb(true);
+  });
+  try{ if(lbOnTop()) history.replaceState(null, ''); }catch(e){}   /* 새로고침 후 남은 상태 정리 */
   function step(d){
     if(!current) return;
     var n = PROJECTS[current].imgs.length;
@@ -1119,7 +1192,7 @@
     render();
   }
 
-  document.getElementById('lbClose').addEventListener('click', closeLb);
+  document.getElementById('lbClose').addEventListener('click', function(){ closeLb(); });
   document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); step(1); });
   document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); step(-1); });
   lb.addEventListener('click', function(e){
